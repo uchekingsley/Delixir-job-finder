@@ -13,7 +13,7 @@ import type {
   TailoredResumeSnapshot,
 } from './types';
 import { loadState, saveState } from './services/storage';
-import { runJobDiscoveryCron } from './services/jobFetcher';
+import { fetchPreScrapedFeed, runJobDiscoveryCron } from './services/jobFetcher';
 import { Sidebar } from './components/Sidebar';
 import { OverviewView } from './components/OverviewView';
 import { JobsView } from './components/JobsView';
@@ -56,6 +56,30 @@ export function App() {
   useEffect(() => {
     window.scrollTo({ top: 0 });
   }, [activeView]);
+
+  // Quietly merge any new listings from the scheduled GitHub Actions jobs-feed.json
+  useEffect(() => {
+    let cancelled = false;
+    void fetchPreScrapedFeed().then((feed) => {
+      if (cancelled || feed.jobs.length === 0) return;
+      setState((prev) => {
+        const existingSignatures = new Set(prev.jobs.map((j) => j.signature));
+        const additions = feed.jobs.filter((j) => j.signature && !existingSignatures.has(j.signature));
+        if (additions.length === 0) return prev;
+        return {
+          ...prev,
+          jobs: [...additions, ...prev.jobs],
+          cronSettings: {
+            ...prev.cronSettings,
+            lastRunAt: feed.updatedAt ?? prev.cronSettings.lastRunAt,
+          },
+        };
+      });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);

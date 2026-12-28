@@ -205,6 +205,24 @@ async function fetchHackerNewsHiring(): Promise<RawCandidate[]> {
     });
 }
 
+export async function fetchPreScrapedFeed(): Promise<{
+  updatedAt?: string;
+  jobs: Job[];
+}> {
+  try {
+    const feedUrl = `${import.meta.env.BASE_URL}jobs-feed.json`;
+    const res = await fetchWithTimeout(feedUrl, 5000);
+    if (!res.ok) return { jobs: [] };
+    const data = (await res.json()) as { updatedAt?: string; jobs?: Job[] };
+    return {
+      updatedAt: data.updatedAt,
+      jobs: Array.isArray(data.jobs) ? data.jobs : [],
+    };
+  } catch {
+    return { jobs: [] };
+  }
+}
+
 export async function runJobDiscoveryCron(
   existingJobs: Job[],
   settings: CronSettings,
@@ -215,6 +233,29 @@ export async function runJobDiscoveryCron(
   const newJobs: Job[] = [];
   const sourceLogs: CronRunLog['sources'] = [];
   let duplicatesSkipped = 0;
+
+  // First pull CORS-free pre-scraped listings committed by GitHub Actions
+  const feed = await fetchPreScrapedFeed();
+  if (feed.jobs.length > 0) {
+    let addedFromFeed = 0;
+    for (const job of feed.jobs) {
+      if (existingSignatures.has(job.signature)) {
+        duplicatesSkipped += 1;
+        duplicateHits[job.signature] = (duplicateHits[job.signature] ?? 0) + 1;
+        continue;
+      }
+      existingSignatures.add(job.signature);
+      newJobs.push(job);
+      addedFromFeed += 1;
+    }
+    sourceLogs.push({
+      source: 'starter',
+      label: 'GitHub Cron Feed',
+      fetched: feed.jobs.length,
+      relevant: feed.jobs.length,
+      added: addedFromFeed,
+    });
+  }
 
   const tasks: Array<{
     id: 'remotive' | 'arbeitnow' | 'jobicy' | 'hn';
