@@ -263,6 +263,85 @@ async function fetchHackerNewsHiring() {
     });
 }
 
+const GREENHOUSE_BOARDS = [
+  { company: 'Moniepoint', slug: 'moniepoint', lagosHint: true },
+  { company: 'Turing', slug: 'turing', lagosHint: false },
+  { company: 'Wise', slug: 'wise', lagosHint: false },
+  { company: 'Stripe', slug: 'stripe', africaFilter: true },
+];
+
+const ASHBY_BOARDS = [
+  { company: 'LemFi', slug: 'lemfi' },
+  { company: 'Taptap Send', slug: 'taptapsend' },
+];
+
+const WORKABLE_BOARDS = [
+  { company: 'FairMoney', slug: 'fairmoney' },
+  { company: 'Kuda', slug: 'kuda' },
+  { company: 'Paystack', slug: 'paystack' },
+  { company: 'Flutterwave', slug: 'flutterwave' },
+  { company: 'Nomba', slug: 'nomba' },
+];
+
+async function fetchGreenhouseBoard({ company, slug, lagosHint, africaFilter }) {
+  const data = await fetchJsonWithTimeout(
+    `https://boards-api.greenhouse.io/v1/boards/${slug}/jobs?content=true`
+  );
+  return (data.jobs ?? [])
+    .filter((j) => {
+      if (!africaFilter) return true;
+      const loc = (j.location?.name ?? '').toLowerCase();
+      return /(nigeria|lagos|africa|emea|remote|dublin|london)/i.test(loc);
+    })
+    .map((j) => ({
+      title: j.title,
+      company,
+      location: j.location?.name || (lagosHint ? 'Lagos / Remote' : 'Remote'),
+      url: j.absolute_url,
+      source: 'greenhouse',
+      sourceLabel: `${company} (Greenhouse)`,
+      postedAt: j.updated_at || new Date().toISOString(),
+      description: j.content || `${company} role in ${j.location?.name || 'Remote'}`,
+      tags: ['ATS Direct', company],
+    }));
+}
+
+async function fetchAshbyBoard({ company, slug }) {
+  const data = await fetchJsonWithTimeout(
+    `https://api.ashbyhq.com/posting-api/job-board/${slug}`
+  );
+  return (data.jobs ?? []).map((j) => ({
+    title: j.title,
+    company,
+    location: `${j.isRemote ? 'Remote · ' : ''}${j.location || 'Global'}`,
+    url: j.jobUrl,
+    source: 'ashby',
+    sourceLabel: `${company} (Ashby)`,
+    postedAt: j.publishedAt || new Date().toISOString(),
+    description: stripHtml(j.descriptionPlain || j.descriptionHtml || `${company} opening`),
+    rawType: j.employmentType || '',
+    tags: ['ATS Direct', company],
+  }));
+}
+
+async function fetchWorkableBoard({ company, slug }) {
+  const data = await fetchJsonWithTimeout(
+    `https://apply.workable.com/api/v1/widget/accounts/${slug}`
+  );
+  return (data.jobs ?? []).map((j) => ({
+    title: j.title,
+    company,
+    location: `${j.telecommuting ? 'Remote · ' : ''}${[j.city, j.country].filter(Boolean).join(', ') || 'Lagos / Nigeria'}`,
+    url: j.url || j.shortlink,
+    source: 'workable',
+    sourceLabel: `${company} (Workable)`,
+    postedAt: j.published_on ? new Date(j.published_on).toISOString() : new Date().toISOString(),
+    description: `${company} — ${j.title}. Department: ${j.department || 'Engineering'}. Location: ${[j.city, j.country].filter(Boolean).join(', ') || 'Remote'}.`,
+    rawType: j.employment_type || '',
+    tags: ['ATS Direct', company, ...(j.department ? [j.department] : [])],
+  }));
+}
+
 async function readExistingFeed() {
   try {
     const raw = await fs.readFile(OUTPUT_PATH, 'utf8');
@@ -290,6 +369,21 @@ async function main() {
     { source: 'arbeitnow', label: 'Arbeitnow', fn: fetchArbeitnow },
     { source: 'jobicy', label: 'Jobicy', fn: fetchJobicy },
     { source: 'hn', label: 'HN Who is Hiring', fn: fetchHackerNewsHiring },
+    ...GREENHOUSE_BOARDS.map((b) => ({
+      source: 'greenhouse',
+      label: `${b.company} (Greenhouse)`,
+      fn: () => fetchGreenhouseBoard(b),
+    })),
+    ...ASHBY_BOARDS.map((b) => ({
+      source: 'ashby',
+      label: `${b.company} (Ashby)`,
+      fn: () => fetchAshbyBoard(b),
+    })),
+    ...WORKABLE_BOARDS.map((b) => ({
+      source: 'workable',
+      label: `${b.company} (Workable)`,
+      fn: () => fetchWorkableBoard(b),
+    })),
   ];
 
   const sourceStats = [];

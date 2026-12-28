@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T20:51:15.902Z",
-  "totalJobs": 8,
-  "newThisRun": 8,
+  "updatedAt": "2026-12-28T21:12:41.146Z",
+  "totalJobs": 13,
+  "newThisRun": 6,
   "sources": [
     {
       "source": "remotive",
       "label": "Remotive",
       "fetched": 10,
       "relevant": 2,
-      "added": 2
+      "added": 1
     },
     {
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
       "relevant": 6,
-      "added": 6
+      "added": 0
     },
     {
       "source": "jobicy",
@@ -27,6 +27,83 @@
     {
       "source": "hn",
       "label": "HN Who is Hiring",
+      "fetched": 0,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "greenhouse",
+      "label": "Moniepoint (Greenhouse)",
+      "fetched": 52,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "greenhouse",
+      "label": "Turing (Greenhouse)",
+      "fetched": 31,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "greenhouse",
+      "label": "Wise (Greenhouse)",
+      "fetched": 18,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "greenhouse",
+      "label": "Stripe (Greenhouse)",
+      "fetched": 224,
+      "relevant": 4,
+      "added": 3
+    },
+    {
+      "source": "ashby",
+      "label": "LemFi (Ashby)",
+      "fetched": 27,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "ashby",
+      "label": "Taptap Send (Ashby)",
+      "fetched": 25,
+      "relevant": 2,
+      "added": 2
+    },
+    {
+      "source": "workable",
+      "label": "FairMoney (Workable)",
+      "fetched": 45,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "workable",
+      "label": "Kuda (Workable)",
+      "fetched": 2,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "workable",
+      "label": "Paystack (Workable)",
+      "fetched": 0,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "workable",
+      "label": "Flutterwave (Workable)",
+      "fetched": 0,
+      "relevant": 0,
+      "added": 0
+    },
+    {
+      "source": "workable",
+      "label": "Nomba (Workable)",
       "fetched": 0,
       "relevant": 0,
       "added": 0
@@ -214,6 +291,102 @@
       ]
     },
     {
+      "id": "greenhouse-stripe__technicalsolutionsen-1c7pmq",
+      "signature": "stripe__technicalsolutionsengineer",
+      "title": "Technical Solutions Engineer",
+      "company": "Stripe",
+      "location": "Seattle, WA, Remote-US",
+      "url": "https://stripe.com/jobs/search?gh_jid=7377101",
+      "source": "greenhouse",
+      "sourceLabel": "Stripe (Greenhouse)",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-21T12:41:52-05:00",
+      "description": "<h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone&#39;s reach while doing the most important work of your career.</span></p> <h3><strong>About the team</strong></h3> <p>Stripe is beloved by developers for the simplicity of our APIs, the thoroughness of our documentation, and our focus on developer experience. The Technical Solutions Engineering (TSE) team is the glue that supports our developer-users and champions developer experience as being central to the overall experience of our users. TSE interacts directly with developer-users more than any other team at Stripe, so your role will have a significant impact on what Stripe is known for and values most. When we do our job well, developers all over the world are able to smoothly launch and grow their businesses on Stripe, whether they’re integrating payments for the first time or building complex financial systems.</p> <h2><strong>What you’ll do</strong></h2> <p>TSEs understand the fundamentals of programming incredibly well and eagerly jump in and familiarize themselves with others’ code. You will do a wide variety of things, including explaining technical concepts about Stripe’s products, build and debug integrations with developers, and produce/improve guides that help our users solve particular problems to be successful with Stripe. You will interact with developers of all skill levels through a variety of mediums, enabling them to be successful when using Stripe.&nbsp;</p> <p>Early on, current team members will devote a large amount of time to teaching you and helping you get to a level of comfort and expertise with Stripe, its services, and how we interact with users. Later, we’d love for you to take on this rol",
+      "requirements": [
+        "ATS Direct",
+        "Stripe"
+      ],
+      "tags": [
+        "Full-Time",
+        "ATS Direct",
+        "Stripe"
+      ],
+      "applyInstructions": "Open the original listing on Stripe (Greenhouse) to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-stripe__tech",
+          "date": "2026-12-28T21:12:40.249Z",
+          "action": "Discovered via GitHub Cron (Stripe (Greenhouse))"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-stripe__fullstacksoftwareeng-d8up41",
+      "signature": "stripe__fullstacksoftwareengineercommunicationtools",
+      "title": "Full-Stack Software Engineer, Communication Tools",
+      "company": "Stripe",
+      "location": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8315954",
+      "source": "greenhouse",
+      "sourceLabel": "Stripe (Greenhouse)",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-15T17:30:28-05:00",
+      "description": "<h2>Who we are</h2> <h3>About Stripe</h3> <p><span style=\"font-weight: 400;\">Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</span></p> <h3>About the team</h3> <p>The Collaboration team helps Stripe employees work smarter and more efficiently, get to know each other, and request and receive help from one another. The team is nimble and creative. We work across a wide stack; on any given day, we discuss user interface design, data models, API design, infrastructure maintenance, agentic integrations, or all of the above. We’re excited to innovate in a space that traditionally isn’t thought of as in the forefront of innovation.</p> <p>Being a small team, we carefully choose what we work on to have the highest leverage. This is not always easy—we work very cross-functionally, partnering with groups from engineering to Communications to senior leadership. But one of our greatest rewards is getting to sit next to and see the impact our work has on our users: our fellow Stripe employees.</p> <h2>What you’ll do</h2> <p>As an engineer on Stripe’s Collaboration team, you will be a key member of a team that acts as a force multiplier on the internal tools that Stripe uses. You will focus on building innovative AI-native experiences that help Stripe employees be more productive across various tasks and activities. You’ll collaborate with other teams across Stripe, combine traditional hands-on engineering with emerging AI capabilities, and experiment with different ideas and approaches to empower and delight your users.</p> <h3>Responsibilities</h3> <ul> <li>Work with a team of smart, motivated engineers who put their users first.</li> <li>Own solutions from end to end, managing complexity and engaging directly with stakeholders to thi",
+      "requirements": [
+        "ATS Direct",
+        "Stripe"
+      ],
+      "tags": [
+        "Full-Time",
+        "ATS Direct",
+        "Stripe"
+      ],
+      "applyInstructions": "Open the original listing on Stripe (Greenhouse) to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-stripe__full",
+          "date": "2026-12-28T21:12:40.248Z",
+          "action": "Discovered via GitHub Cron (Stripe (Greenhouse))"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-stripe__fullstackengineermon-csdd4n",
+      "signature": "stripe__fullstackengineermoneymovement",
+      "title": "Full Stack Engineer, Money Movement",
+      "company": "Stripe",
+      "location": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8226261",
+      "source": "greenhouse",
+      "sourceLabel": "Stripe (Greenhouse)",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-15T17:30:03-05:00",
+      "description": "<h2>Who we are</h2> <h2>About Stripe</h2> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities.&nbsp;</p> <p>Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <p>&nbsp;</p> <h2>About the team</h2> <p>The Direct Surfaces Team’s mission is to make it delightful for users to manage their money. We’re rebuilding and unbundling the core of Stripe so that no matter what the business, the location or use-case there is a single place that can fulfil all financial needs: <a href=\"https://stripe.com/treasury\">Stripe Treasury</a>. This is a 0 → 1 new business at Stripe so if that sounds exciting we’d love to hear from you!</p> <p>&nbsp;</p> <h2>What you’ll do</h2> <p>Full-stack engineers at Stripe are comfortable working on new products under fluid conditions, seamlessly balancing tactical and strategic considerations.&nbsp;</p> <p>&nbsp;</p> <p>Responsibilities</p> <ul> <li>Scope and lead technical projects, laying the groundwork for our products to iteratively evolve and scale</li> <li>Design, build, expand and maintain UIs their related APIs and services</li> <li>Work with our partners to design and launch new features and capabilities</li> <li>Align our technical decisions with Stripe’s broad strategic initiatives, while also advocating for needs specific to emerging new businesses</li> <li>Work with engineers across the company to understand when existing infrastructure can be leveraged vs. when building a bespoke solution is prudent</li> <li>Develop and execute against both short- and long-term roadmaps. Make effective tradeoffs that consider business priorities, user experience, and a sustainable technical foundation</li> </ul> <p>&nbsp;</p> <h2>Who you are</h2> <p>We’re looking for fullstack software engineers with experience building scalable products who have an eye for d",
+      "requirements": [
+        "ATS Direct",
+        "Stripe"
+      ],
+      "tags": [
+        "Full-Time",
+        "ATS Direct",
+        "Stripe"
+      ],
+      "applyInstructions": "Open the original listing on Stripe (Greenhouse) to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-stripe__full",
+          "date": "2026-12-28T21:12:40.248Z",
+          "action": "Discovered via GitHub Cron (Stripe (Greenhouse))"
+        }
+      ]
+    },
+    {
       "id": "remotive-mitremedia__leadfullstackrai-qsit51",
       "signature": "mitremedia__leadfullstackrailsengineer",
       "title": "Tech Lead Full-Stack Rails Engineer",
@@ -290,8 +463,72 @@
       "activity": [
         {
           "id": "act-fluenceinter",
-          "date": "2026-12-28T20:51:14.943Z",
+          "date": "2026-12-28T21:12:36.568Z",
           "action": "Discovered via GitHub Cron (Remotive)"
+        }
+      ]
+    },
+    {
+      "id": "ashby-taptapsend__engineeringdirec-jka9o2",
+      "signature": "taptapsend__engineeringdirector",
+      "title": "Engineering, Director",
+      "company": "Taptap Send",
+      "location": "New York",
+      "url": "https://jobs.ashbyhq.com/TaptapSend/8e0b3f9c-2c7b-4625-89a3-dc847a51d80c",
+      "source": "ashby",
+      "sourceLabel": "Taptap Send (Ashby)",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-11-05T15:09:28.885+00:00",
+      "description": "The Role As Consumer Engineering Leader, you’ll be the engineering counterpart to our Consumer Product Leader. Together you’ll own a simple question: How can we extend our product suite to be integrated deeper with our customers’ financial lives? Engineering leadership at Taptap Send is hands on. You’ll be building POCs while managing/coaching a team of super passionate, high caliber engineers. We are looking for someone who finds themselves on the cusp of product and engineering and is excited to shape the next generation of products at a company with millions of customers. The mandate is to move fast and autonomously, understand our customers, build new products they love, and become the financial home for the immigrant communities we serve. Key Responsibilities - Own the Outcomes: Partner with Product to set and hit targets on adoption, retention, and how well our products serve the range of a customer’s financial life. You’re accountable for how well these products work, not just for shipping them. - Run the Experiment Loop: Take ideas from hypothesis to live test in weeks, not quarters. Build POCs yourself. Instrument everything. Read the data honestly and recommend, kill, or scale. - Spot the Opportunities: Bring your own ideas. You should be looking at our customers, our data, and the market and arriving with a point of view on the next unmet need worth solving. - Ship the Winners: When a bet proves out, lead the work to harden it and get it into the core app at production quality with reliability, security, and compliance standards intact. - Stay Hands-On: Contribute code. You set the technical direction for consumer product engineering and you’re in it with the team. - Build and Lead a Small, High-Leverage Team: Hire, coach, and retain product-minded engineers who thrive on ambiguity and speed. - Work Across the Company: Partner with teams across the business to get experiments live and learnings shared, building on our existing systems and creating new ones that other teams can plug into. What We’re Looking For - Product-Minded Engineers: Your background is building user-facing products and the services behind it. You’re comfortable owning a feature en",
+      "requirements": [
+        "ATS Direct",
+        "Taptap Send"
+      ],
+      "tags": [
+        "Full-Time",
+        "ATS Direct",
+        "Taptap Send"
+      ],
+      "applyInstructions": "Open the original listing on Taptap Send (Ashby) to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-taptapsend__",
+          "date": "2026-12-28T21:12:40.408Z",
+          "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
+        }
+      ]
+    },
+    {
+      "id": "ashby-taptapsend__engineerpayoutne-pp10g2",
+      "signature": "taptapsend__engineerpayoutnetwork",
+      "title": "Senior Engineer, Payout Network",
+      "company": "Taptap Send",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/TaptapSend/eef0ff5a-eaab-4ee3-bbd6-95941fc42bf9",
+      "source": "ashby",
+      "sourceLabel": "Taptap Send (Ashby)",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-07-23T09:24:39.062+00:00",
+      "description": "The Role We are looking for a Senior Engineer to join our growing engineering team, and build out our backend third party integration systems as we scale. For us, this isn’t just about technical performance, but also supporting the internal human processes that will always power much of our product. You will work closely with Product, Operations, Customer Support, Growth and other functions to design and build out a reliable, performant, and secure platform for handling remittances across countries. As an early member of the team, we hope you will also have a lot of impact on our team culture, processes and norms. Taptap Send is a cross-platform mobile app developed with React Native and TypeScript, which talks to a backend service written in Kotlin and backed by a PostgreSQL database, all of which runs on AWS and is managed via Terraform and Ansible. This is a backend-focused role, but you will have plenty of opportunities to work across the stack to bring Taptap Send's industry-leading product to new countries.. We’re an encouraging environment that values both teamwork and autonomy, and have many exciting upcoming challenges, including: scaling up to handle increased volume and complexity, helping our analysts derive business and product insights to drive growth and retention, building internal tools for our customer support and acquisition efforts, and much more! Your Responsibilities: - Build out unified interface encapsulating dozens of third party payment integrations - Work on one of the pillar revenue centers of the organization - Take ownership of backend system architecture and implementation - Build performant and resilient data flows; keeping security in mind during every step - Work closely with product team to regularly ship working features - Work in an iterative fashion - Evaluate and deliver timeline estimates Requirements: - 7+ years of professional experience building backend systems - Proficiency with Kotlin or Java / JVM - Proficiency with PostgreSQL - Experience with AWS: S3, SQS, SNS, Lambda, etc. - Experience implementing and managing elaborate integrations with third-party APIs - Experience working on systems that have real-world perfor",
+      "requirements": [
+        "ATS Direct",
+        "Taptap Send"
+      ],
+      "tags": [
+        "Full-Time",
+        "ATS Direct",
+        "Taptap Send"
+      ],
+      "applyInstructions": "Open the original listing on Taptap Send (Ashby) to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-taptapsend__",
+          "date": "2026-12-28T21:12:40.407Z",
+          "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
     }

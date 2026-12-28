@@ -143,6 +143,9 @@ export function JobsView({
           onChange={(e) => setSource(e.target.value)}
         >
           <option value="ALL">All sources</option>
+          <option value="greenhouse">Greenhouse ATS (Moniepoint, Stripe, Wise...)</option>
+          <option value="ashby">Ashby ATS (LemFi, Taptap Send...)</option>
+          <option value="workable">Workable ATS (FairMoney, Kuda, Paystack...)</option>
           <option value="remotive">Remotive</option>
           <option value="arbeitnow">Arbeitnow</option>
           <option value="jobicy">Jobicy</option>

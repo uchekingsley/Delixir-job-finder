@@ -21,6 +21,9 @@ export type SourceId =
   | 'arbeitnow'
   | 'jobicy'
   | 'hn'
+  | 'greenhouse'
+  | 'ashby'
+  | 'workable'
   | 'starter'
   | 'manual';
 
