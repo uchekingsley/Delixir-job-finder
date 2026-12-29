@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T06:28:43.484Z",
-  "totalJobs": 17,
-  "newThisRun": 7,
+  "updatedAt": "2026-12-29T19:45:06.197Z",
+  "totalJobs": 25,
+  "newThisRun": 11,
   "sources": [
     {
       "source": "remotive",
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 5,
-      "added": 0
+      "relevant": 7,
+      "added": 7
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 4,
-      "added": 4
+      "relevant": 1,
+      "added": 1
     },
     {
       "source": "hn",
@@ -34,7 +34,7 @@
     {
       "source": "greenhouse",
       "label": "Moniepoint (Greenhouse)",
-      "fetched": 52,
+      "fetched": 48,
       "relevant": 0,
       "added": 0
     },
@@ -55,7 +55,7 @@
     {
       "source": "greenhouse",
       "label": "Stripe (Greenhouse)",
-      "fetched": 222,
+      "fetched": 221,
       "relevant": 4,
       "added": 0
     },
@@ -110,6 +110,248 @@
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow-drevise__fullstackproducteng-a0nmgr",
+      "signature": "drevise__fullstackproductengineermwd",
+      "title": "Full Stack Product Engineer (m/w/d)",
+      "company": "Drevise",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/drevise/full-stack-product-engineer-berlin-236579",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-29T17:32:28.000Z",
+      "description": "Wichtige Voraussetzung: Für diese Position sind fließende Deutschkenntnisse (C1) in Wort und Schrift zwingend erforderlich. Da du regelmäßig mit deutschsprachigen Kunden und Stakeholdern kommunizierst, ist dies eine unverzichtbare Voraussetzung. Nicht ausreichende Deutschkenntnisse führen zu einer automatischen Absage. Unsere Mission bei Drevise Die Fertigungsindustrie bildet das Fundament unserer modernen Welt. Doch während künstliche Intelligenz ganze Branchen verändert, arbeiten Ingenieure und Fertigungsexperten noch immer mit fragmentierten Systemen, manuellen Prozessen und Wissen, das über unzählige Dokumente und Unternehmen verteilt ist. Wir bei Drevise wollen das grundlegend verändern. Wir arbeiten an einer Zukunft, in der technisches Wissen nicht länger in einzelnen Systemen und Köpfen verborgen bleibt, sondern intelligent miteinander vernetzt wird. Dafür entwickeln wir eine KI-Plattform, die technische Produktdaten versteht, Experten unterstützt und Unternehmen miteinander verbindet. Unser Ziel: Die Art und Weise neu definieren, wie Produkte weltweit entwickelt, gefertigt und auf den Markt gebracht werden. Unser Team will mehr, als nur einen Job zu machen: Wir hinterfragen bestehende Grenzen, übernehmen Verantwortung und bauen gemeinsam etwas auf, das bleibt. Wer bei Drevise einsteigt, gestaltet nicht nur ein Unternehmen mit, sondern die Zukunft einer der wichtigsten Industrien der Welt. Aufgaben DEINE MISSION BEI DREVISE KI ist nur so gut wie das Produkt, in das sie eingebettet ist. Als Full Stack Product Engineer entwickelst du nicht nur Software, sondern übernimmst echte Verantwortung für die Weiterentwicklung unseres Produkts. Du arbeitest über den gesamten Stack hinweg und verantwortest eigene Produktmodule – von der ersten Anforderungsanalyse über die Konzeption und Implementierung bis hin zu Testing, Deployment und kontinuierlicher Verbesserung. Du bist nicht jemand, der lediglich Tickets abarbeitet. Du verstehst die Probleme unserer Anwender, hinterfragst Anforderungen, entwickelst eigene Lösungsvorschläge und stellst sicher, dass aus Ideen funktionierende, zuverlässige Produktfunktionen werden. DEINE VERANTWORTLICHKEITEN End-to-End Product Owne",
+      "requirements": [
+        "Software Development"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Development"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-drevise__ful",
+          "date": "2026-12-29T19:45:03.320Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-mischokgmbh__leadengineermwd-hz0pg",
+      "signature": "mischokgmbh__leadengineermwd",
+      "title": "Lead Engineer (m/w/d)",
+      "company": "Mischok GmbH",
+      "location": "Augsburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/lead-engineer-augsburg-478214",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-29T17:30:46.000Z",
+      "description": "Die Mischok GmbH hat eine klare Mission: Wir machen Mittelstandsunternehmen digital erfolgreich. So erfolgreich, dass Deutschland und Europa wieder eine führende Rolle in der digitalen Welt einnehmen. Wir arbeiten partnerschaftlich mit unseren Kunden, bauen langfristige Beziehungen und schaffen gemeinsam digitale Produkte, die wirklich Wirkung entfalten. Dabei begleiten wir die gesamte digitale Wertschöpfungskette: Von der Software- und Datenplattform-Entwicklung über den Betrieb (DevOps) bis hin zu Data Engineering, Data Science und KI-gestützten Lösungen. Und wir geben unser Wissen aktiv an unsere Kunden weiter. Unsere Kernwerte sind: 🔥 Passion: Wir lieben, was wir tun. Expertise und Freude bei der Arbeit sind uns wichtig. 💪 Ermächtigung: Wir befähigen unsere Kunden, Partner und Teams, Technologie selbst zu nutzen und Verantwortung zu übernehmen. 🤝 Integrität: Wir handeln zuverlässig, offen und verbindlich. Zusammenhalt ist uns wichtig. 🏆 Erfolg: Struktur, Weiterentwicklung und Zielerreichung treiben uns an. Deine Rolle Als Lead Engineer bist du Entwickler:in, technische Leitung und Mentor:in in einem. Du schreibst selbst Code, führst Entwicklerteams fachlich durch wechselnde Kundenprojekte und sorgst dafür, dass unsere Software und unser Nachwuchs gleichermaßen wachsen. Deine Aufgaben Du leitest Entwicklerteams in wechselnden Kundenprojekten fachlich an. Du bist technische Ansprechperson für unsere Kund:innen und arbeitest eng mit deren Teams zusammen. Du analysierst Geschäftsanforderungen und entwickelst daraus tragfähige technische Konzepte und Architekturen. Du entwickelst selbst mit, im Backend wie im Frontend, und reviewst Code bis zur Release-Qualität. Du verantwortest Codequalität, Best Practices und die technologische Weiterentwicklung im Team. Du begleitest Nachwuchskräfte als Mentor:in, fachlich wie in ihrer persönlichen Entwicklung. Du förderst den Wissensaustausch im Team und mit unseren Kund:innen. Was du mitbringst Mindestens sechs Jahre Erfahrung in der Softwareentwicklung, idealerweise in einem Dienstleistungs- oder Beratungsumfeld. Fundierte Erfahrung mit einem Enterprise-Framework wie z. B. Spring Boot. Erfahrung in der Frontend-Entwickl",
+      "requirements": [
+        "Software Development"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Development"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-mischokgmbh_",
+          "date": "2026-12-29T19:45:03.316Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-affirm__softwareengineeriifu-lkvl67",
+      "signature": "affirm__softwareengineeriifullstackopenbanking",
+      "title": "Software Engineer II, Full stack (Open Banking)",
+      "company": "Affirm",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/173141-software-engineer-ii-full-stack-open-banking",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-29T14:18:16+00:00",
+      "description": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The Engineering team builds systems that power Affirm’s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we’re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering. About the team To make Affirm the best way to pay, the Consumer Payments team works to ensure that any customer can successfully utilize their financial data and preferred payment method to transact, without harming their financial health. The systems owned by the Consumer Payments team move billions of dollars per year, this means reliability and scalability are at the heart of everything we do. As part of the Open Banking team within Consumer Payments, you'll be working on building reliable, scalable and secure integrations with financial institutions and partners so that Affirm's customers can continue to get the best outcomes. What you’ll do With the support of your team’s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” & on-call efforts. You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process. What we look for You have experience shipping web apps using declarative U",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-affirm__soft",
+          "date": "2026-12-29T19:45:03.652Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-yoummday__fullstackengineerm-uc1o5u",
+      "signature": "yoummday__fullstackengineermfdpython",
+      "title": "(Senior) Full Stack Engineer (m/f/d) Python",
+      "company": "Yoummday",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-full-stack-engineer-python-munich-27971",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-29T12:40:13.000Z",
+      "description": "Your mission Build software that helps thousands of service agents deliver better customer experiences. As a (Senior) Full Stack Engineer in our Platform Development team, you’ll turn complex workflows into reliable backend services and usable interfaces, and help guide the team’s technical decisions. Work hybrid from our offices in Munich or Berlin. We're looking for a full-stack engineer who has built and run Python services in production and also works across the stack. You bring curiosity about new approaches and the initiative to turn a problem into a working solution. You'll work across the stack, using AI where it adds value, and take responsibility for the quality of what you deliver. What you will do Understand the problem. Work directly with business stakeholders and UX to understand workflows, question assumptions and choose simple solutions. Check whether what you ship improves the user experience and creates business value. Build reliable software. Develop backend services, APIs and data models, and connect them to usable interfaces that thousands of talents rely on daily. Own the full lifecycle. Take changes from an initial idea through implementation, testing and deployment to operation and improvement. Work with your team on security, performance and reliability. Improve agentic engineering workflows. Use coding agents for implementation, refactoring and testing. Improve repository guidance, automation and feedback loops, verify generated code, and share approaches that improve delivery speed and quality. Your skillset Solid software foundations. You have practical experience building and maintaining backend software. You can reason about API design, data modelling, SQL, automated testing and common failure cases, and explain your technical choices. Python in production. You have built and operated backend services in Python, ideally with FastAPI. Backend is your main focus. You contribute to web interfaces in TypeScript and React and want to deepen these skills. Product experience. Ideally, you have built software for real users in a product company, not only internal tools or client projects, and have owned a product long enough to live with yo",
+      "requirements": [
+        "Research & Development / Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Research & Development / Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-yoummday__fu",
+          "date": "2026-12-29T19:45:03.317Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-probatixhealthgmbh__fullstac-8ub1qu",
+      "signature": "probatixhealthgmbh__fullstackdevelopermwd",
+      "title": "Senior Full-Stack Developer (m/w/d)",
+      "company": "Probatix Health GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/senior-full-stack-developer-berlin-18735",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-29T11:30:54.000Z",
+      "description": "Du verantwortest unsere Plattform Ende-zu-Ende, von der Architektur bis zum Betrieb, mit Symfony 7 und React. Vollzeit, hybrid in Berlin. Werde Teil der Probatix Health GmbH und baue mit uns die Zukunft der Labordiagnostik. Wir suchen jemanden, der unsere Plattform nicht nur baut, sondern verantwortet – Ende-zu-Ende, von Architektur bis Betrieb. Wenn du Ownership lebst, in einem agilen Setup wirkst und echten Impact willst, bist du richtig. Deine Aufgaben Feature-Entwicklung & Plattform-Ausbau: Symfony 7 (Backend) und React (Frontend), PHP 8, saubere Architektur, klare Schnittstellen. Skalierung & Performance: belastbare, performante Services konzipieren und produktionsreif ausrollen. Integrationen: API Platform, Mirth Connect, HL7, FHIR – sichere, robuste Datenflüsse. End-to-End-Ownership: von Planung über Implementierung, CI/CD, Testing und Deployment bis zum Betrieb. DevOps & Infrastruktur: Containerisierung (Docker), Orchestrierung (z. B. Kubernetes), Cloud (AWS/GCP), Infrastructure as Code (z. B. Terraform), Observability (Logs, Metrics, Tracing), Alerting und Incident-Handling. Security & Reliability: Least-Privilege, Secrets-Management, Hardening, Backup/Restore, Performance-Budgets. Collaboration: enge Abstimmung mit Design, Product und Operations; klare PRs, Tech Docs, Knowledge Sharing. Das bringst du mit Mindestens 4 Jahre Erfahrung als Full-Stack-Developer in einem produktiven Umfeld (idealerweise Digital Health oder regulierte Domänen). Fundierte Skills in Symfony 7, React und moderner API-Entwicklung. Praxis in Systemintegrationen und Gesundheitsstandards (HL7, FHIR) sowie im Web-Stack (nginx). Hands-on-Erfahrung mit CI/CD, Cloud-Infrastruktur, Docker/Kubernetes, IaC und Monitoring/Alerting. Arbeitsstil: pragmatisch, test- und datengetrieben, lieferfähig – du übernimmst Verantwortung und schaffst Klarheit. Teamfit: offen, konstruktiv, hoher Qualitätsanspruch und der Wille, Dinge wirklich voranzutreiben. Das bieten wir Schlüsselrolle in einem eigenfinanzierten Unternehmen mit klarer Mission und kurzer Time-to-Impact. Ownership: breite Entscheidungsfreiheit, direkter Einfluss auf Produkt, Architektur und Roadmap. Arbeitsmodus: modernes Setup in Berli",
+      "requirements": [
+        "Software Development"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Development"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-probatixheal",
+          "date": "2026-12-29T19:45:03.317Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-forteilgmbhbonify__softwaree-c67r7l",
+      "signature": "forteilgmbhbonify__softwareengineerfrontendmobile",
+      "title": "(Senior) Software Engineer — Frontend (Mobile)",
+      "company": "Forteil GmbH - bonify",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/senior-software-engineer-frontend-mobile-berlin-148171",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-29T10:30:38.000Z",
+      "description": "About us Join bonify, Germany’s leading platform for credit scoring and financial management. We are on a mission to revolutionize the FinTech industry and make the credit score and financial data available and transparent for our users. We are looking for Frontend Software Engineers (Mid-Level and Senior) to build great products and shape the evolution of our React Native mobile apps for iOS and Android, as well as our React-based web applications. This role goes beyond traditional frontend development. You will deliver new features, improve our mobile experience and contribute to the ongoing evolution of our applications, while keeping user needs in mind and taking ownership of solutions from development to release and beyond. While mobile development is at the core of your role, you will have the opportunity to contribute across the entire TypeScript-based stack, expand your technical expertise and collaborate closely with other disciplines. You will be part of an engineering culture that values ownership, clear communication, technical leadership and continuous learning, where pair programming and AI-assisted development are integral parts of our everyday work. Your tasks Deliver features from understanding the problem through design, implementation, testing, release and production operation. Build and maintain our React Native applications for iOS and Android using TypeScript, with a strong focus on usability, performance and reliability. Contribute to our React web applications and across the stack where your skills and interests take you. Think end to end about user journeys, application behavior, service interactions and data. Build mobile experiences that account for platform differences, application lifecycle, varying devices and unreliable network conditions. Collaborate closely with design and product to turn user needs into intuitive, accessible interfaces. Work extensively with AI tools to explore approaches, develop software, write tests, investigate issues and improve how we work. Apply engineering judgement to AI-assisted work by taking ownership and responsibility for its correctness, security and maintainability. Improve application structure,",
+      "requirements": [
+        "Software Development"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Development"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-forteilgmbhb",
+          "date": "2026-12-29T19:45:03.317Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-mrpmyrecruitmentpartners__fu-2vgdrw",
+      "signature": "mrpmyrecruitmentpartners__fullstackdevelopermwdphpsymfonyberlin",
+      "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin",
+      "company": "MRP My Recruitment Partners Ltd.",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-full-stack-developer-php-symfony-berlin-195904",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-29T10:20:08.000Z",
+      "description": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony – Berlin Der Plan steht: Jetzt fehlst du. Bring unsere Software von Legacy-PHP auf Symfony und React. Auf einen Blick Stack: PHP 8.1 (Legacy) → Symfony · jQuery/Vanilla-JS → React · MySQL/MariaDB, SingleStore · Git, CI/CD Deutsch: mindestens C1 (Voraussetzung) Gehalt: 52.000–62.000 € brutto/Jahr, für außergewöhnliche Profile auch mehr · unbefristet, Vollzeit Arbeitsmodell: hybrid, 3 Tage Büro / 2 Tage remote Standort: Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1) Die Rolle Unser Produkt Konsentas läuft täglich in Bürgerämtern in ganz Deutschland, und es ist über viele Jahre gewachsen: Das Backend läuft auf PHP 8.x ohne Framework, das Frontend auf jQuery und Vanilla-JS, Tests gibt es bisher wenige. Bis Ende 2027 stellen wir schrittweise auf Symfony um, das Frontend wird auf React vereinheitlicht. Der Plan steht, es fehlt die Kapazität. Du entwickelst Features, pflegst und modernisierst den bestehenden Code, führst Code-Reviews durch und baust die Testabdeckung aus. Dabei triffst du eigenständig technische Entscheidungen im Arbeitsalltag. Außerdem begleitest du unsere zwei Auszubildenden fachlich und nimmst gelegentlich an Kundenterminen teil. Dein Profil Erfahrung: etwa 4–5 Jahre in der professionellen Softwareentwicklung (ein Richtwert, keine harte Grenze) PHP: Fundiertes modernes PHP 8.x und praktische Erfahrung mit Symfony Legacy-Code: Du gehst sicher mit gewachsenen Codebasen um. Du refaktorierst, debuggst und entwickelst weiter, ohne alles neu zu schreiben. JavaScript/React: solide Erfahrung im Frontend, jQuery schreckt dich nicht ab Datenbanken: relationale Datenbanken wie MySQL/MariaDB oder SingleStore und sicherer Umgang mit SQL Tooling: Git und Arbeit mit CI/CD AI: produktiver Einsatz von KI-Tools wie Claude Code oder Codex Sprache: Deutsch auf C1-Niveau, Englisch mindestens B1 Arbeitsweise: eigenständig, strukturiert, proaktiv und mit hohem Qualitätsanspruch Persönlich: eine eigenständige, qualitätsbewusste Arbeitsweise und Freude daran, Wissen weiterzugeben Abschluss: Ausbildung oder FH-Abschluss zählen bei uns genauso viel wie ein Uni-Studium. Entscheidend ist deine Praxiserfahrung. Pluspunkte",
+      "requirements": [
+        "Technical",
+        "vocational"
+      ],
+      "tags": [
+        "Full-Time",
+        "Technical",
+        "vocational"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-mrpmyrecruit",
+          "date": "2026-12-29T19:45:03.319Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-gironasoftwareentwicklunggmb-loz06w",
+      "signature": "gironasoftwareentwicklunggmbh__fullstackdevelopermwdphpsymfony",
+      "title": "Senior Full-Stack Developer (m/w/d) – PHP/Symfony",
+      "company": "Girona Softwareentwicklung GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-full-stack-developer-php-symfony-berlin-419864",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-29T09:30:46.000Z",
+      "description": "Der Plan steht: Jetzt fehlst du. Bring unsere Software von Legacy-PHP auf Symfony und React. Auf einen Blick Stack: PHP 8.1 (Legacy) → Symfony · jQuery/Vanilla-JS → React · MySQL/MariaDB, SingleStore · Git, CI/CD Deutsch: mindestens C1 (Voraussetzung) Gehalt: 52.000–62.000 € brutto/Jahr, für außergewöhnliche Profile auch mehr · unbefristet, Vollzeit Arbeitsmodell: hybrid, 3 Tage Büro / 2 Tage remote Standort: Berlin-Zehlendorf, direkt am S-Bahnhof Zehlendorf (S1) Die Rolle Unser Produkt Konsentas läuft täglich in Bürgerämtern in ganz Deutschland, und es ist über viele Jahre gewachsen: Das Backend läuft auf PHP 8.x ohne Framework, das Frontend auf jQuery und Vanilla-JS, Tests gibt es bisher wenige. Bis Ende 2027 stellen wir schrittweise auf Symfony um, das Frontend wird auf React vereinheitlicht. Der Plan steht, es fehlt die Kapazität. Du entwickelst Features, pflegst und modernisierst den bestehenden Code, führst Code-Reviews durch und baust die Testabdeckung aus. Dabei triffst du eigenständig technische Entscheidungen im Arbeitsalltag. Außerdem begleitest du unsere zwei Auszubildenden fachlich und nimmst gelegentlich an Kundenterminen teil. Dein Profil Erfahrung: etwa 4–5 Jahre in der professionellen Softwareentwicklung (ein Richtwert, keine harte Grenze) PHP: Fundiertes modernes PHP 8.x und praktische Erfahrung mit Symfony Legacy-Code: Du gehst sicher mit gewachsenen Codebasen um. Du refaktorierst, debuggst und entwickelst weiter, ohne alles neu zu schreiben. JavaScript/React: solide Erfahrung im Frontend, jQuery schreckt dich nicht ab Datenbanken: relationale Datenbanken wie MySQL/MariaDB oder SingleStore und sicherer Umgang mit SQL Tooling: Git und Arbeit mit CI/CD AI: produktiver Einsatz von KI-Tools wie Claude Code oder Codex Sprache: Deutsch auf C1-Niveau, Englisch mindestens B1 Arbeitsweise: eigenständig, strukturiert, proaktiv und mit hohem Qualitätsanspruch Persönlich: eine eigenständige, qualitätsbewusste Arbeitsweise und Freude daran, Wissen weiterzugeben Abschluss: Ausbildung oder FH-Abschluss zählen bei uns genauso viel wie ein Uni-Studium. Entscheidend ist deine Praxiserfahrung. Pluspunkte: REST/API-Design und Schnittstellenentwicklung, automatisi",
+      "requirements": [
+        "Software Development"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Development"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-gironasoftwa",
+          "date": "2026-12-29T19:45:03.319Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
     {
       "id": "jobicy-affirm__softwareengineerfull-rkd6uy",
       "signature": "affirm__softwareengineerfullstackrepaymentsux",
@@ -583,7 +825,7 @@
       "activity": [
         {
           "id": "act-fluenceinter",
-          "date": "2026-12-29T06:28:39.787Z",
+          "date": "2026-12-29T19:45:03.115Z",
           "action": "Discovered via GitHub Cron (Remotive)"
         }
       ]
@@ -615,7 +857,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-29T06:28:42.918Z",
+          "date": "2026-12-29T19:45:05.655Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -647,7 +889,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-29T06:28:42.918Z",
+          "date": "2026-12-29T19:45:05.655Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
