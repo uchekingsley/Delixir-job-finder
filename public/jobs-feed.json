@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T21:12:41.146Z",
-  "totalJobs": 13,
-  "newThisRun": 6,
+  "updatedAt": "2026-12-29T06:28:43.484Z",
+  "totalJobs": 17,
+  "newThisRun": 7,
   "sources": [
     {
       "source": "remotive",
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 6,
+      "relevant": 5,
       "added": 0
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 0,
-      "added": 0
+      "relevant": 4,
+      "added": 4
     },
     {
       "source": "hn",
@@ -55,9 +55,9 @@
     {
       "source": "greenhouse",
       "label": "Stripe (Greenhouse)",
-      "fetched": 224,
+      "fetched": 222,
       "relevant": 4,
-      "added": 3
+      "added": 0
     },
     {
       "source": "ashby",
@@ -110,6 +110,126 @@
     }
   ],
   "jobs": [
+    {
+      "id": "jobicy-affirm__softwareengineerfull-rkd6uy",
+      "signature": "affirm__softwareengineerfullstackrepaymentsux",
+      "title": "Senior Software Engineer, Fullstack (Repayments UX)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172943-senior-software-engineer-fullstack-repayments-ux",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-29T01:21:24+00:00",
+      "description": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Repayment UX Engineering team is growing, and we're looking for a Senior Full-Stack Software Engineer. We're a full-stack team located entirely in Europe within the same time zone, but culturally rooted in Silicon Valley. We directly improve the financial lives of over 20 million people. We build and own user journeys that enable them to pay back loans worth collectively over $40B each year. Our team exists to make these moments the most reliable and transparent in world-class consumer finance. Our work is agile and fast-paced and we rigorously measure the impact it has on the behavior of our users. This role rewards curiosity, ownership, and a builder's mindset. You'll know exactly what your objectives are, you'll have what you need to hit them, and you'll choose your own path to get there. You'll learn quickly from experienced teammates and grow your craft on problems that matter at scale. If you want to build something new and operate it at scale – come join us! What You'll Do You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery. You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. You will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them. You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” & on-call efforts. You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tec",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-affirm__soft",
+          "date": "2026-12-29T06:28:40.241Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-affirm__softwareengineerfull-fanx9l",
+      "signature": "affirm__softwareengineerfullstackinternationalaccelerator",
+      "title": "Senior Software Engineer, Fullstack (International Accelerator)",
+      "company": "Affirm",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/172942-senior-software-engineer-fullstack-international-accelerator",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-29T01:21:08+00:00",
+      "description": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The International Accelerator Engineering team is growing, and we're looking for a Senior Software Engineer to join us! We're a full-stack team located entirely in Europe within the same time zone, but culturally rooted in Silicon Valley. We directly improve the financial lives of over 20 million people shaping how Affirm builds Direct-to-Consumer products for Canada, the UK, and future international markets. We build and own various products used by our consumers, like the Affirm App and other Direct to Consumer products across international markets. We are here to make sure we reach and provide useful tools to our users so they can experience honest financial products at their fullest. Our work is agile and fast-paced, shipping new code to production for millions to use across geographies and rigorously measuring the impact it has on them. This role rewards curiosity, ownership, ability to zoom in and out, switch contexts often, also in an open contribution model, and a builder's mindset. You'll know exactly what your objectives are, you'll have what you need to hit them, and you'll choose your own path to get there, while constantly looking for ways to get AI to increase productivity on a daily basis. You'll learn quickly from experienced teammates and grow your craft on problems that matter at scale. If you want to build something new and operate it at scale – come join us! What You'll Do · You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery. · You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs. · You will proactively identify project, process, technology or business issues, advocate for the",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-affirm__soft",
+          "date": "2026-12-29T06:28:40.242Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-oowlishtechnology__pythonbac-z827au",
+      "signature": "oowlishtechnology__pythonbackenddeveloper",
+      "title": "Python Backend Developer",
+      "company": "Oowlish Technology",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/172896-python-backend-developer",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-28T23:26:56+00:00",
+      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role We are looking for a skilled Python Backend Developer with strong hands-on experience designing, developing, and maintaining backend services, APIs, automation solutions, and system integrations. In this role, you will contribute to the development of reliable, scalable, secure, and maintainable software solutions, translating business and technical requirements into high-quality applications and services. You will collaborate with cross-functional and internationally distributed teams, including Product, Architecture, QA, DevOps, and other engineering stakeholders, throughout the software development lifecycle. The ideal candidate has a strong foundation in Python backend development, API design, database interactions, automated testing, and modern software engineering practices, with the ability to troubleshoot production issues and take ownership of technical solutions. Key Responsibilities: Design, develop, and maintain Python-based backend applications and services. Develop and maintain APIs, automation scripts, and system integrations. Translate business and technical requirements into reliable and maintainable software solutions. Write clean, modular, reusable, well-documented, and testable Python code. Design and implement database interactions, optimize queries, and improve dat",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-oowlishtechn",
+          "date": "2026-12-29T06:28:40.242Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-binance__techicalsupport-s2606m",
+      "signature": "binance__techicalsupport",
+      "title": "Techical Support",
+      "company": "Binance",
+      "location": "Hong Kong",
+      "url": "https://jobicy.com/jobs/172831-techical-support",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-28T21:37:26+00:00",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You'll Do Support retail and VIP users on the App, Website, Desktop Client and API. Troubleshoot and resolve technical issues, using logs, databases, monitoring and code to find root causes. Identify product bugs and improvement opportunities. Work with the BUs to improve the product and the user experience. Assist the Incident Management team with technical incidents. Join post-incident reviews and give recommendations. Build and maintain internal tools and automation, including AI-driven ones, to make the team more efficient. What We're Looking For 5+ years of experience in one or a combination of the following. Depth in one area plus the ability to learn the rest matters more than covering everything. DevOps / Infrastructure: CI/CD, public cloud (AWS / GCP / Azure / Alibaba Cloud), Linux, containers (Docker / Kubernetes), IaC, monitoring and logging, scripting. Solid networking fundamentals: HTTP(S), DNS, proxies, VPN. Software Development: Java / Spring Boot, Go, Python, Node.js or Rust on the backend. Or JavaScript / TypeScript on the frontend. Android, iOS, H5 or Flutter on the client. Technical Support / Solutions / Project Management: pre-sales or post-sales technical support, solutions engineering, or technical project management for products with a million-level user base. Plus: production AI project experience (skills, harnesses, agentic loops), a financial services or Web3 background. Fluency in English is required to be able to coordinate with overseas partners and stakeholders. Additional languages, such as Mandarin, would be an advantage. Why Binance Shape the future of finance Collaborate w",
+      "requirements": [
+        "Technical Support"
+      ],
+      "tags": [
+        "Full-Time",
+        "Technical Support"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-binance__tec",
+          "date": "2026-12-29T06:28:40.242Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
     {
       "id": "arbeitnow-elevenlabs__mobileengineerel-g6urso",
       "signature": "elevenlabs__mobileengineerelevenmusic",
@@ -463,7 +583,7 @@
       "activity": [
         {
           "id": "act-fluenceinter",
-          "date": "2026-12-28T21:12:36.568Z",
+          "date": "2026-12-29T06:28:39.787Z",
           "action": "Discovered via GitHub Cron (Remotive)"
         }
       ]
@@ -495,7 +615,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-28T21:12:40.408Z",
+          "date": "2026-12-29T06:28:42.918Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -527,7 +647,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-28T21:12:40.407Z",
+          "date": "2026-12-29T06:28:42.918Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
