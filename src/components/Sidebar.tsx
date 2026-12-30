@@ -8,7 +8,12 @@ import {
   Radio,
   Plus,
   RefreshCw,
+  Cloud,
+  CloudOff,
+  LogIn,
+  LogOut,
 } from 'lucide-react';
+import type { User } from 'firebase/auth';
 import type { CronSettings, NavView } from '../types';
 import { relativeTime } from '../services/analyzer';
 
@@ -27,6 +32,10 @@ interface SidebarProps {
   onOpenQuickImport: () => void;
   mobileOpen: boolean;
   onCloseMobile: () => void;
+  authUser: User | null;
+  syncStatus: 'offline' | 'syncing' | 'synced' | 'error';
+  onSignIn: () => void;
+  onSignOut: () => void;
 }
 
 export function Sidebar({
@@ -39,6 +48,10 @@ export function Sidebar({
   onOpenQuickImport,
   mobileOpen,
   onCloseMobile,
+  authUser,
+  syncStatus,
+  onSignIn,
+  onSignOut,
 }: SidebarProps) {
   const navItems: Array<{
     id: NavView;
@@ -110,6 +123,71 @@ export function Sidebar({
         </nav>
 
         <div className="sidebar-footer">
+          <div className="cron-status-box" style={{ marginBottom: 8 }}>
+            <div className="cron-status-top">
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                {authUser ? (
+                  <Cloud
+                    size={13}
+                    style={{
+                      color:
+                        syncStatus === 'error'
+                          ? 'var(--danger, #e5484d)'
+                          : syncStatus === 'syncing'
+                            ? 'var(--amber, #d97706)'
+                            : 'var(--success, #16a34a)',
+                    }}
+                  />
+                ) : (
+                  <CloudOff size={13} style={{ color: 'var(--ink-tertiary)' }} />
+                )}
+                {authUser
+                  ? syncStatus === 'syncing'
+                    ? 'Syncing...'
+                    : syncStatus === 'error'
+                      ? 'Sync paused'
+                      : 'Cloud Synced'
+                  : 'Local Only'}
+              </span>
+              {authUser ? (
+                <button
+                  type="button"
+                  className="icon-btn"
+                  style={{ width: 22, height: 22 }}
+                  onClick={onSignOut}
+                  title="Sign out"
+                  aria-label="Sign out"
+                >
+                  <LogOut size={12} />
+                </button>
+              ) : null}
+            </div>
+            {authUser ? (
+              <div
+                style={{
+                  color: 'var(--ink-tertiary)',
+                  overflow: 'hidden',
+                  textOverflow: 'ellipsis',
+                  whiteSpace: 'nowrap',
+                }}
+                title={authUser.email ?? undefined}
+              >
+                {authUser.email || authUser.displayName || 'Signed in'}
+              </div>
+            ) : (
+              <button
+                id="sidebar-signin-btn"
+                type="button"
+                className="btn btn-secondary btn-sm"
+                style={{ width: '100%', marginTop: 6, justifyContent: 'center' }}
+                onClick={onSignIn}
+              >
+                <LogIn size={13} />
+                Sign in with Google
+              </button>
+            )}
+          </div>
+
           <button
             id="sidebar-quick-import-btn"
             type="button"

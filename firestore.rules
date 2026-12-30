@@ -1,0 +1,307 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Strictly per-user isolated cross-device sync for Delixir Job Finder.
+// No public reads/writes and no cross-user access.
+//
+// Document: users/{userId}/state/{docId}
+// Document ID: 'meta' (all other docIds denied)
+// Fields:
+//   - version: number (required, >= 0) - schema/state version
+//   - profile: map (optional) - MasterProfile PII (strictly owner-only)
+//   - resumeSnapshots: list (optional, max 200) - TailoredResumeSnapshot[]
+//   - outreach: list (optional, max 500) - OutreachLead[]
+//   - answers: list (optional, max 200) - AnswerItem[]
+//   - prepQuestions: list (optional, max 300) - PrepQuestion[]
+//   - cronLogs: list (optional, max 200) - CronRunLog[]
+//   - cronSettings: map (optional) - CronSettings
+//   - fxRates: map (optional) - FxRates (USD_TO_NGN, GBP_TO_USD, EUR_TO_USD)
+//   - updatedAt: string (ISO 8601) or timestamp (optional) - last sync time
+//
+// Collection: users/{userId}/jobs/{jobId}
+// Document ID: jobId (must match data.id, immutable on update)
+// Fields:
+//   - id: string (required, immutable, must equal jobId, 1..200 chars)
+//   - title: string (required, 1..300 chars)
+//   - company: string (required, 1..200 chars)
+//   - status: string (required, enum: 'new' | 'saved' | 'applied' | 'screening' | 'interview' | 'offer' | 'rejected')
+//   - signature: string (optional, <= 500 chars)
+//   - location: string (optional, <= 300 chars)
+//   - url: string (optional, empty or http(s)://, <= 2000 chars)
+//   - source: string (optional, enum of SourceId values)
+//   - sourceLabel: string (optional, <= 120 chars)
+//   - workType: string (optional, enum: 'Contract' | 'Full-Time' | 'Part-Time' | 'Freelance')
+//   - eligibility: string (optional, enum of EligibilityTag values)
+//   - salaryText: string (optional, <= 200 chars)
+//   - postedAt: string (optional, <= 64 chars) or timestamp
+//   - description: string (optional, <= 100000 chars)
+//   - requirements: list (optional, max 100)
+//   - tags: list (optional, max 100)
+//   - applyInstructions: string (optional, <= 5000 chars)
+//   - howToApplyUrl: string (optional, empty or http(s)://, <= 2000 chars)
+//   - appliedAt: string (optional, <= 64 chars) or timestamp
+//   - followUpDate: string (optional, <= 64 chars) or timestamp
+//   - takeHomeDeadline: string (optional, <= 64 chars) or timestamp
+//   - interviewDate: string (optional, <= 64 chars) or timestamp
+//   - interviewNotes: string (optional, <= 20000 chars)
+//   - resumeSnapshotId: string (optional, <= 200 chars)
+//   - resumeVariantLabel: string (optional, <= 200 chars)
+//   - activity: list (optional, max 500)
+//   - isArchived: bool (optional)
+//   - duplicateCount: number (optional, 0..100000)
+//   - updatedAt: string (ISO 8601) or timestamp (optional)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidOptionalString(data, field, minLen, maxLen) {
+      return !(field in data) || isValidString(data[field], minLen, maxLen);
+    }
+
+    function isValidUrl(url, maxLen) {
+      return url is string &&
+        url.size() <= maxLen &&
+        (url.matches("^https://.*") || url.matches("^http://.*"));
+    }
+
+    function isValidOptionalUrl(data, field, maxLen) {
+      return !(field in data) ||
+        (data[field] is string &&
+         (data[field].size() == 0 || isValidUrl(data[field], maxLen)));
+    }
+
+    function isValidDateString(dateStr) {
+      return dateStr is string &&
+        dateStr.size() <= 64 &&
+        dateStr.matches("^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.*Z?$");
+    }
+
+    function isValidOptionalUpdatedAt(data) {
+      return !('updatedAt' in data) ||
+        data.updatedAt is timestamp ||
+        isValidDateString(data.updatedAt);
+    }
+
+    function isValidOptionalDateField(data, field) {
+      return !(field in data) ||
+        data[field] is timestamp ||
+        isValidString(data[field], 0, 64);
+    }
+
+    function isValidList(val, maxSize) {
+      return val is list && val.size() <= maxSize;
+    }
+
+    function isValidOptionalList(data, field, maxSize) {
+      return !(field in data) || isValidList(data[field], maxSize);
+    }
+
+    function isValidOptionalBool(data, field) {
+      return !(field in data) || data[field] is bool;
+    }
+
+    function isValidOptionalNumber(data, field, minVal, maxVal) {
+      return !(field in data) ||
+        (data[field] is number && data[field] >= minVal && data[field] <= maxVal);
+    }
+
+    function isValidOptionalEnum(data, field, allowed) {
+      return !(field in data) || (data[field] is string && data[field] in allowed);
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidProfile(profile) {
+      let allowedKeys = [
+        'fullName', 'headline', 'location', 'email', 'phone',
+        'links', 'summary', 'coreSkills', 'skillCategories',
+        'experiences', 'projects', 'education', 'certifications'
+      ];
+      return profile is map &&
+        hasOnlyAllowedFields(profile, allowedKeys) &&
+        isValidOptionalString(profile, 'fullName', 0, 200) &&
+        isValidOptionalString(profile, 'headline', 0, 400) &&
+        isValidOptionalString(profile, 'location', 0, 200) &&
+        isValidOptionalString(profile, 'email', 0, 320) &&
+        isValidOptionalString(profile, 'phone', 0, 60) &&
+        isValidOptionalString(profile, 'summary', 0, 5000) &&
+        isValidOptionalList(profile, 'links', 30) &&
+        isValidOptionalList(profile, 'coreSkills', 150) &&
+        isValidOptionalList(profile, 'skillCategories', 30) &&
+        isValidOptionalList(profile, 'experiences', 50) &&
+        isValidOptionalList(profile, 'projects', 100) &&
+        isValidOptionalList(profile, 'education', 30) &&
+        isValidOptionalList(profile, 'certifications', 50);
+    }
+
+    function isValidCronSettings(cs) {
+      let allowedKeys = ['enabled', 'intervalMinutes', 'enabledSources', 'lastRunAt'];
+      return cs is map &&
+        hasOnlyAllowedFields(cs, allowedKeys) &&
+        isValidOptionalBool(cs, 'enabled') &&
+        isValidOptionalNumber(cs, 'intervalMinutes', 0, 10080) &&
+        (!('enabledSources' in cs) || (
+          cs.enabledSources is map &&
+          cs.enabledSources.keys().hasOnly(['remotive', 'arbeitnow', 'jobicy', 'hn'])
+        )) &&
+        isValidOptionalDateField(cs, 'lastRunAt');
+    }
+
+    function isValidFxRates(fx) {
+      let allowedKeys = ['USD_TO_NGN', 'GBP_TO_USD', 'EUR_TO_USD'];
+      return fx is map &&
+        hasOnlyAllowedFields(fx, allowedKeys) &&
+        isValidOptionalNumber(fx, 'USD_TO_NGN', 0, 1000000) &&
+        isValidOptionalNumber(fx, 'GBP_TO_USD', 0, 1000) &&
+        isValidOptionalNumber(fx, 'EUR_TO_USD', 0, 1000);
+    }
+
+    function isValidMetaState(data) {
+      let allowedKeys = [
+        'version',
+        'profile',
+        'resumeSnapshots',
+        'outreach',
+        'answers',
+        'prepQuestions',
+        'cronLogs',
+        'cronSettings',
+        'fxRates',
+        'updatedAt'
+      ];
+      return hasOnlyAllowedFields(data, allowedKeys) &&
+        hasRequiredFields(data, ['version']) &&
+        data.version is number && data.version >= 0 && data.version <= 100000 &&
+        (!('profile' in data) || isValidProfile(data.profile)) &&
+        isValidOptionalList(data, 'resumeSnapshots', 200) &&
+        isValidOptionalList(data, 'outreach', 500) &&
+        isValidOptionalList(data, 'answers', 200) &&
+        isValidOptionalList(data, 'prepQuestions', 300) &&
+        isValidOptionalList(data, 'cronLogs', 200) &&
+        (!('cronSettings' in data) || isValidCronSettings(data.cronSettings)) &&
+        (!('fxRates' in data) || isValidFxRates(data.fxRates)) &&
+        isValidOptionalUpdatedAt(data);
+    }
+
+    function isValidJob(data, jobId) {
+      let allowedKeys = [
+        'id', 'signature', 'title', 'company', 'location', 'url',
+        'source', 'sourceLabel', 'workType', 'eligibility', 'salaryText',
+        'postedAt', 'description', 'requirements', 'tags',
+        'applyInstructions', 'howToApplyUrl',
+        'status', 'appliedAt', 'followUpDate', 'takeHomeDeadline',
+        'interviewDate', 'interviewNotes', 'resumeSnapshotId',
+        'resumeVariantLabel', 'activity', 'isArchived', 'duplicateCount',
+        'updatedAt'
+      ];
+      let validStatuses = [
+        'new', 'saved', 'applied', 'screening', 'interview', 'offer', 'rejected'
+      ];
+      let validSources = [
+        'remotive', 'arbeitnow', 'jobicy', 'hn',
+        'greenhouse', 'ashby', 'workable', 'starter', 'manual'
+      ];
+      let validWorkTypes = ['Contract', 'Full-Time', 'Part-Time', 'Freelance'];
+      let validEligibilities = [
+        'Worldwide', 'Africa / EMEA', 'WAT-Friendly',
+        'Lagos Local', 'US/EU Only', 'Unknown'
+      ];
+
+      return hasOnlyAllowedFields(data, allowedKeys) &&
+        hasRequiredFields(data, ['id', 'title', 'company', 'status']) &&
+        isValidString(data.id, 1, 200) &&
+        data.id == jobId &&
+        isValidString(data.title, 1, 300) &&
+        isValidString(data.company, 1, 200) &&
+        data.status is string && data.status in validStatuses &&
+        isValidOptionalString(data, 'signature', 0, 500) &&
+        isValidOptionalString(data, 'location', 0, 300) &&
+        isValidOptionalUrl(data, 'url', 2000) &&
+        isValidOptionalEnum(data, 'source', validSources) &&
+        isValidOptionalString(data, 'sourceLabel', 0, 120) &&
+        isValidOptionalEnum(data, 'workType', validWorkTypes) &&
+        isValidOptionalEnum(data, 'eligibility', validEligibilities) &&
+        isValidOptionalString(data, 'salaryText', 0, 200) &&
+        isValidOptionalDateField(data, 'postedAt') &&
+        isValidOptionalString(data, 'description', 0, 100000) &&
+        isValidOptionalList(data, 'requirements', 100) &&
+        isValidOptionalList(data, 'tags', 100) &&
+        isValidOptionalString(data, 'applyInstructions', 0, 5000) &&
+        isValidOptionalUrl(data, 'howToApplyUrl', 2000) &&
+        isValidOptionalDateField(data, 'appliedAt') &&
+        isValidOptionalDateField(data, 'followUpDate') &&
+        isValidOptionalDateField(data, 'takeHomeDeadline') &&
+        isValidOptionalDateField(data, 'interviewDate') &&
+        isValidOptionalString(data, 'interviewNotes', 0, 20000) &&
+        isValidOptionalString(data, 'resumeSnapshotId', 0, 200) &&
+        isValidOptionalString(data, 'resumeVariantLabel', 0, 200) &&
+        isValidOptionalList(data, 'activity', 500) &&
+        isValidOptionalBool(data, 'isArchived') &&
+        isValidOptionalNumber(data, 'duplicateCount', 0, 100000) &&
+        isValidOptionalUpdatedAt(data);
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Per-user app state metadata (only docId == 'meta' is allowed).
+    // Strictly owner-only because profile contains PII.
+    match /users/{userId}/state/{docId} {
+      allow read: if isOwner(userId) && docId == 'meta';
+      allow create: if isOwner(userId) && docId == 'meta' && isValidMetaState(request.resource.data);
+      allow update: if isOwner(userId) && docId == 'meta' && isValidMetaState(request.resource.data);
+      allow delete: if isOwner(userId) && docId == 'meta';
+    }
+
+    // Per-user synced job listings & tracker state.
+    match /users/{userId}/jobs/{jobId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidJob(request.resource.data, jobId);
+      allow update: if isOwner(userId) &&
+        isValidJob(request.resource.data, jobId) &&
+        areImmutableFieldsUnchanged(['id']);
+      allow delete: if isOwner(userId);
+    }
+
+    // Default deny for all other paths.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

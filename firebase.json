@@ -1,4 +1,22 @@
 {
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Delixir Job Finder",
+        "supportEmail": "uchekingsley15@gmail.com",
+        "authorizedRedirectUris": [
+          "https://delixir-job-finder.firebaseapp.com/__/auth/handler",
+          "https://delixir-job-finder.web.app/__/auth/handler",
+          "https://uchekingsley.github.io/__/auth/handler",
+          "http://localhost:5173"
+        ]
+      }
+    }
+  },
   "hosting": {
     "public": "dist",
     "ignore": [
