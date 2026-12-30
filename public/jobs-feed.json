@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T05:34:58.650Z",
-  "totalJobs": 27,
-  "newThisRun": 5,
+  "updatedAt": "2026-12-30T13:52:16.364Z",
+  "totalJobs": 32,
+  "newThisRun": 8,
   "sources": [
     {
       "source": "remotive",
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 2,
-      "added": 0
+      "relevant": 6,
+      "added": 5
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 2,
-      "added": 2
+      "relevant": 0,
+      "added": 0
     },
     {
       "source": "hn",
@@ -34,7 +34,7 @@
     {
       "source": "greenhouse",
       "label": "Moniepoint (Greenhouse)",
-      "fetched": 48,
+      "fetched": 52,
       "relevant": 0,
       "added": 0
     },
@@ -76,7 +76,7 @@
     {
       "source": "workable",
       "label": "FairMoney (Workable)",
-      "fetched": 45,
+      "fetched": 47,
       "relevant": 0,
       "added": 0
     },
@@ -110,6 +110,156 @@
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow-bjak__mobileengineeraifinanc-gpd2eu",
+      "signature": "bjak__mobileengineeraifinanceagent",
+      "title": "Mobile Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-engineer-ai-finance-agent-germany-273480",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T06:40:12.000Z",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for mobile developers to build BJAK's AI Neobank App across Android and iOS. This role is for strong mobile builders who can ship clean, reliable and intuitive mobile experiences, whether their main strength is Android, iOS or both. What You'll Own Build and ship mobile features for Android and/or iOS. Create simple mobile flows for insurance, payments, claims, renewals and financial services. Work with product, design and backend teams to turn complex journeys into usable mobile products. Integrate APIs and handle edge cases, loading states, errors and production issues. Improve app performance, reliability, crash rate and user experience. Support fast product launches, experiments and iterations across mobile journeys. Help set high standards for mobile product quality across the app. What We're Looking For 3+ years of mobile development experience in Android, iOS or both. Strong experience with Kotlin and/or Swift. Experience shipping production apps used by real users. Strong product sense and attention to mobile UX. Able to work with APIs, analytics, crash logs and production feedback. Fast, practica",
+      "requirements": [
+        "Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-bjak__mobile",
+          "date": "2026-12-30T13:52:14.502Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-bjak__mobileengineer-vk59",
+      "signature": "bjak__mobileengineer",
+      "title": "Mobile Engineer",
+      "company": "Bjak",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-engineer-germany-55072",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T06:40:12.000Z",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for mobile developers to build BJAK's AI Neobank App across Android and iOS. This role is for strong mobile builders who can ship clean, reliable and intuitive mobile experiences, whether their main strength is Android, iOS or both. What You'll Own Build and ship mobile features for Android and/or iOS. Create simple mobile flows for insurance, payments, claims, renewals and financial services. Work with product, design and backend teams to turn complex journeys into usable mobile products. Integrate APIs and handle edge cases, loading states, errors and production issues. Improve app performance, reliability, crash rate and user experience. Support fast product launches, experiments and iterations across mobile journeys. Help set high standards for mobile product quality across the app. What We're Looking For 3+ years of mobile development experience in Android, iOS or both. Strong experience with Kotlin and/or Swift. Experience shipping production apps used by real users. Strong product sense and attention to mobile UX. Able to work with APIs, analytics, crash logs and production feedback. Fast, practica",
+      "requirements": [
+        "Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-bjak__mobile",
+          "date": "2026-12-30T13:52:14.502Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-bjak__mobiledeveloper-331a7x",
+      "signature": "bjak__mobiledeveloper",
+      "title": "Mobile Developer",
+      "company": "Bjak",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-developer-germany-315063",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T06:40:11.000Z",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for mobile developers to build BJAK's AI Neobank app across Android and iOS. This role is for strong mobile builders who can ship clean, reliable and intuitive mobile experiences, whether their main strength is Android, iOS or both. What Will You Build Build mobile features across Android, iOS or cross-platform flows depending on your strength. Create clean journeys for onboarding, accounts, payments, cards, transfers, rewards, travel, FX and AI-assisted features. Work from product problem to shipped mobile experience, not just assigned screens. Collaborate with backend, design, product and AI teams to launch reliable customer-facing features. Improve app quality through production feedback, analytics, crash reports and user behaviour. Help raise the standard for mobile UX, reliability and speed across the product. What We're Looking For Strong mobile development experience in Android, iOS or both. Experience shipping production mobile apps used by real users. Good product sense, UX judgement and attention to edge cases. Able to work across APIs, releases, debugging and production issues. Hands-on builder",
+      "requirements": [
+        "Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-bjak__mobile",
+          "date": "2026-12-30T13:52:14.502Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-bjak__fullstacksoftwareengin-jdfw58",
+      "signature": "bjak__fullstacksoftwareengineeraifinanceagent",
+      "title": "Full Stack Software Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T06:40:11.000Z",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for full stack engineers to build fast across BJAK's AI Finance Agent. This role is for product-minded engineers who can move across frontend, backend, internal tools and customer journeys to turn ideas into working products quickly. What You'll Own Build customer-facing and internal product features end to end. Develop web flows, backend APIs, admin tools, dashboards and operational systems. Support products across insurance, payments, savings, investing, travel and financial services. Work with product, design, mobile and operations teams to launch fast. Integrate APIs, handle data flows and improve production reliability. Use analytics, feedback and production issues to improve features after launch. Help build tools that reduce manual work and improve speed across the business. What We're Looking For 3+ years of full stack software engineering experience. Strong frontend and backend fundamentals. Experience with modern web frameworks, APIs, databases and production systems. Able to build useful products quickly without needing perfect specs. Good product sense, UX awareness and attention to detail. Co",
+      "requirements": [
+        "Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-bjak__fullst",
+          "date": "2026-12-30T13:52:14.503Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-bjak__fullstackengineer-ta03jt",
+      "signature": "bjak__fullstackengineer",
+      "title": "Full Stack Engineer",
+      "company": "Bjak",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T06:40:11.000Z",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. The Role We are looking for full stack engineers to build fast across BJAK's AI Neobank app. This role is for product-minded engineers who can move across frontend, backend, internal tools and customer journeys to turn ideas into working products quickly. What You'll Own Build and ship full product features across frontend, backend, APIs and databases. Create customer and internal workflows for onboarding, accounts, payments, rewards, travel, FX, support automation, KYC and risk. Turn ambiguous product problems into working systems with clean UX and reliable backend logic. Work closely with product, design, mobile, backend and AI engineers to launch fast and improve after release. Build internal tools and automation that reduce manual work and help teams operate at scale. Own your work beyond release: monitor, debug, learn and improve. What We're Looking For Strong full stack engineering experience with real shipped products. Comfortable across frontend, backend, APIs, databases and production debugging. Good frontend execution using React, Next.js, Vue or similar modern stack. Good backend fundamentals around APIs, data models,",
+      "requirements": [
+        "Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-bjak__fullst",
+          "date": "2026-12-30T13:52:14.503Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
     {
       "id": "jobicy-maze__fullstackproductengine-4xp2ok",
       "signature": "maze__fullstackproductengineertypescript",
@@ -885,7 +1035,7 @@
       "activity": [
         {
           "id": "act-fluenceinter",
-          "date": "2026-12-30T05:34:56.845Z",
+          "date": "2026-12-30T13:52:14.402Z",
           "action": "Discovered via GitHub Cron (Remotive)"
         }
       ]
@@ -917,7 +1067,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-30T05:34:57.995Z",
+          "date": "2026-12-30T13:52:16.099Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -949,7 +1099,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-30T05:34:57.995Z",
+          "date": "2026-12-30T13:52:16.099Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
