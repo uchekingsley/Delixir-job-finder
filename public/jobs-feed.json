@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T13:52:16.364Z",
-  "totalJobs": 32,
-  "newThisRun": 8,
+  "updatedAt": "2026-12-30T23:24:22.502Z",
+  "totalJobs": 39,
+  "newThisRun": 10,
   "sources": [
     {
       "source": "remotive",
@@ -21,8 +21,8 @@
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 0,
-      "added": 0
+      "relevant": 3,
+      "added": 2
     },
     {
       "source": "hn",
@@ -34,14 +34,14 @@
     {
       "source": "greenhouse",
       "label": "Moniepoint (Greenhouse)",
-      "fetched": 52,
+      "fetched": 50,
       "relevant": 0,
       "added": 0
     },
     {
       "source": "greenhouse",
       "label": "Turing (Greenhouse)",
-      "fetched": 31,
+      "fetched": 30,
       "relevant": 0,
       "added": 0
     },
@@ -110,6 +110,216 @@
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow-oxa__fullstackengineer-ieco27",
+      "signature": "oxa__fullstackengineer",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Oxa",
+      "location": "Oxford",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oxa/senior-full-stack-engineer-oxford-88431",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T21:40:13.000Z",
+      "description": "At Oxa, we're building the future of Industrial Mobile Autonomy (IMA) and are in the market for new talent. Oxa’s customers are the operators of some of the world's largest industrial facilities. Our technology transforms existing industrial vehicles into intelligent autonomous fleets, unlocking new levels of productivity, safety, and performance. ‘The phone in your hand, the coffee on your desk, the shirt on your back - they all moved through a web of ports (air and sea), distribution yards and manufacturing hubs. This is the invisible circulatory system of global trade, and it relies entirely on a relentless, repetitive shuffle of goods. Towing. This towing task happens in complex, commerce-critical industrial environments. Here, having self driving technology “do the driving” delivers immediate, measurable impact. IMA will revolutionise the movement of goods across the world's ports, airports, and yards. You can be part of that as an Oxbot’ ‘Paul Newman - Founder and CEO’ Our Products: Our products are built on four core technology pillars which come together to build a complete system: Oxa Ware – Our modular autonomy hardware systems for consistent and repeatable integration of autonomy with existing vehicles. Oxa Driver – Our Physical AI, embodied in Oxa Ware, self-driving software that enables vehicles to perceive, reason, and drive autonomously in complex real-world environments. Oxa Foundry – Our development toolchain that leverages generative AI to continuously train and assure Oxa Driver, synthesising situations and sensor data. Oxa Hub – Our suite of cloud services for monitoring, managing and orchestrating fleets driven by Oxa Driver, including an API for integration with existing logistics systems. Behind these technologies is our exceptional team, the Oxbots. We are home to some of the world's leading experts in autonomous systems, robotics, machine learning, artificial intelligence, cloud infrastructure, and distributed software engineering. Together, we're solving some of the hardest technical challenges in autonomy, turning the research and development we do into production and deploying it into environments. Making robots do useful work. Your T",
+      "requirements": [
+        "Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-oxa__fullsta",
+          "date": "2026-12-30T23:24:20.733Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-pleo__fullstackdataanalystgr-etoduj",
+      "signature": "pleo__fullstackdataanalystgrowthintelligence",
+      "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
+      "company": "Pleo",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pleo/senior-fullstack-data-analyst-growth-intelligence-united-kingdom-64307",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T21:40:12.000Z",
+      "description": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork that comes with expense management needs to move out the way. That’s why we built a spend management platform that streamlines the whole process, from employee spending to approvals and reconciliation. Finance teams get clarity and control of all the numbers and data in one place and employees get an experience that they actually enjoy. The word “Pleo” in Greek means “more than you’d expect,” and that mindset has driven our growth since 2015 and our 40,000+ customers. Today we’re 750+ people from over 65 nationalities who take pride in understanding customer needs, turning complex problems into simple solutions, challenging the way things are done, and aiming for the highest outcome. We haven’t got everything figured out, but we’re committed to developing and delivering an experience as elevated as the craft of finance. About the role Growth Intelligence owns the commercial data layer that powers Pleo's GTM engine from acquisition, retention and, propensity modelling to customer health. The team supports RevOps, Customer Experience, Customer Success, and senior commercial leadership with the data and models they need to make faster, smarter decisions. As a Senior Full Stack Data Analyst, you sit at the intersection of commercial analytics and customer intelligence. You build end-to-end analytics solutions (retention models, growth analyses, activation funnels, and GTM dashboards) that directly influence how Pleo acquires, onboards, retains, and grows its customer base. Who you'll work with You will report to the Senior Manager of the Growth Intelligence team. You will partner primarily with Customer Experience, Sales, and Success teams. You will also work closely with the onboarding and self-serve product teams as well as colleagues across Growth Intelligence and the broader data community, including Data Scientists in your team and Analytics Engineers who own the modelling layer your analysis depends on. For e",
+      "requirements": [
+        "Data"
+      ],
+      "tags": [
+        "Full-Time",
+        "Data"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-pleo__fullst",
+          "date": "2026-12-30T23:24:20.735Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-smarkets__dataengineer-afk4b5",
+      "signature": "smarkets__dataengineer",
+      "title": "Data Engineer",
+      "company": "Smarkets",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/smarkets/data-engineer-london-493854",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-30T21:40:11.000Z",
+      "description": "Who are we? Smarkets: Predicting the Future of Betting Smarkets runs one of the world’s most sophisticated prediction markets, handling over £29 billion in volume since 2010 and engaging 200,000+ traders globally. We’re a technology company that happens to revolutionise betting - from sports to political markets, to delivering the sharpest prices and the fairest odds. Our stack is designed for scale, reliability, and speed: Linux, Kafka, Postgres, Kubernetes, with Python 3, C++, Rust and React powering our platform. We build infrastructure that institutions trust while keeping trading accessible to everyone. Our edge? We’ve thrived through every market cycle, competitor, and industry revolution. At the heart of our success are our people. We create a high-performance environment where exceptional talent can thrive, blending deep business experience with a commercial mindset to drive strategic growth. If you’re ready to help shape the future of prediction markets with cutting-edge technology and a customer-first philosophy, Smarkets is where you belong. The Team The Data Team is responsible for taking the wealth of data that Smarkets generates and using it to drive insights which improve the business. Since Smarkets produces a huge amount of data - including sports event data, payments information, order flow and user analytics - there are many opportunities for the team to add real business value. The team’s responsibilities currently span across three different areas: Data Engineering: development and maintenance of ETL pipelines, services and APIs, and data-related infrastructure like Redshift or BigQuery; Data Science and Machine Learning: data exploration, ML models training and ML Ops to extract new insights from data; Analytics and Reporting: creation of data models and dashboards as well as automation of reporting pipelines for different teams, stakeholders and third-parties. In a typical week, a data engineer in the Data team would: Add a new python ETL pipeline that segments users interested in specific sports through analysing behaviour which streamlines and tailors marketing communications to those users; Develop a new endpoint to a Flask API, add uni",
+      "requirements": [
+        "Tech"
+      ],
+      "tags": [
+        "Full-Time",
+        "Tech"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-smarkets__da",
+          "date": "2026-12-30T23:24:20.735Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-lessonup__fullstacklead-4yawbg",
+      "signature": "lessonup__fullstacklead",
+      "title": "Full Stack Tech Lead",
+      "company": "LessonUp",
+      "location": "Den Haag, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lessonup/full-stack-tech-lead-den-haag-370521",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T21:31:39.000Z",
+      "description": "About LessonUp LessonUp is a leading platform and educational software-as-a-service (SaaS) for teachers. We equip teachers with a range of innovative tools and resources that help them to create engaging and effective learning experiences. Our mission is to empower teachers to create the most engaging, joyful, and effective learning moments. Our ambition is to support 1 million teachers worldwide and to make a positive impact on the education of the next generations. About the role As Full Stack Tech Lead, you'll own the technical design of large parts of LessonUp. You'll lead complex technical projects, mentor engineers and work closely with product and design. We welcome engineers whose depth is in either backend or frontend: you'll own architecture across the stack, and we'll lean on your specialty. Full Stack Development: Write code that sets the standard for the engineering team. Work efficiently with AI coding agents and help the team do the same: delegate well-scoped work, review the output critically and stay accountable for what ships. Design and build features end to end, from APIs, data models and services to user interfaces. Keep APIs, services and data handling fast and scalable as usage grows. Own frontend performance and accessibility, so lessons load fast and work well on the devices teachers and students use in class. Architecture: Design and evolve the backend architecture, including our modular monolith, its supporting services and the boundaries between them, balancing scalability, reliability and maintainability. Shape the frontend architecture, including component structure, state and data-fetching patterns, and our design system in Storybook. Technical Leadership: Lead technical discussions and architectural planning, and prepare technical designs for features and larger initiatives. Shape our testing strategy across the stack, from unit and component tests to end-to-end tests with Playwright. Review code and provide hands-on mentorship to engineers at every level, from junior to senior. Delivery & Collaboration: Shape the product roadmap and technical requirements with product managers, designers and stakeholders, and explain technical tr",
+      "requirements": [
+        "Tech"
+      ],
+      "tags": [
+        "Full-Time",
+        "Tech"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-lessonup__fu",
+          "date": "2026-12-30T23:24:20.735Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-roboflow__fullstackengineer-t56glh",
+      "signature": "roboflow__fullstackengineer",
+      "title": "Full Stack Engineer",
+      "company": "Roboflow",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/173536-full-stack-engineer-4",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T17:22:02+00:00",
+      "description": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We’re building the tools, community, and resources needed to make the world programmable with artificial intelligence. Roboflow simplifies building and using computer vision models. Today, over 1M+ developers, including those from half the Fortune 100, use Roboflow’s machine learning open source and hosted tools. That includes counting cells to accelerate cancer research, improving construction site safety , digitizing floor plans , preserving coral reef populations , guiding drone flight , and much more . Roboflow is supported by great customers and investors, having raised over 63 million from Y Combinator, Google Ventures, Craft Ventures, Sam Altman, Lachy Groom, amongst other leading software investors. Roboflowers are passionate builders who value ownership, accountability, and a bias toward action. We're curious, hands-on with new tech, and prefer showing our work over talking about it. Many of us have a founder mindset and thrive in our high-autonomy environment. What You'll Do You'll be tasked with a wide range of projects. Each engineer has a realm they focus on, but we're still small enough that we don't have the luxury of deep specialization. We're looking for technical generalists that aren’t afraid to dive into a new stack or toolchain if the need arises (but JavaScript and Node.js make up the brunt of the existing codebase). Most of the things we work on are parts of the core product (which is an end-to-end pipeline for building computer vision projects spanning from image ingestion to annotation to training and deployment) but from time to time we're also working on things like integrating marketing and sales tools, fighting fires, automating internal processes, and open source projects. You'll have a wide degree of freedom to advocate for which projects you think should be highest priority and will contribute to our strategy decisions. If you need a rigid list of tasks spelled out in a multi-month roadmap, this role probably won't be a good fit. The majority of our codebase is wri",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-roboflow__fu",
+          "date": "2026-12-30T23:24:21.236Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-momomedical__mediorfullstack-ozc2ey",
+      "signature": "momomedical__mediorfullstackdeveloper",
+      "title": "Medior/Senior Full Stack Developer",
+      "company": "Momo Medical",
+      "location": "Delft, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/momo-medical/medior-senior-full-stack-developer-delft-111142",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-30T15:51:25.000Z",
+      "description": "Do you want to work in a dynamic environment where your code really makes a difference? Are you a passionate developer who enjoys tackling complex technical challenges? Join the Customer Champions team and create a world-class app in which all the value of the Momo platform comes together. Help us create reusable, and above all, user-friendly components and interactions that make caregivers love the app. Who is Momo? Momo Medical is a fast-growing and ambitious scale-up, tackling one of the biggest societal challenges: the future of elderly care. Over the next decade, demand for care is expected to double, while 30% of the current workforce is projected to retire. Our innovative solutions aim to reduce the pressure on healthcare workers while improving the quality of care for residents. The most valuable aspects of the role 🚀 Your work defines the way caregivers interact with the app as well as how it looks . All while staying in very close contact with them to understand exactly what they need. ⚓ Work together with many teams , such as production, customer success, and hardware, to translate real-world problems into reliable software. 💛 You contribute to better care for nursing home residents and help reduce the workload for healthcare professionals . 📍 You’re available 32 - 40 hours per week and happy to spend at least 4 days per week with the team in Delft. 🎊 Thursday pizza nights, Friday drinks, team activities, travel allowance, pension plan, and plenty of growth opportunities that match your ambitions. Your key responsibilities As part of a multidisciplinary team you will work on innovative solutions that have a direct impact on healthcare professionals in the Netherlands and abroad. You will have the opportunity to develop your skills, specialize or grow into a team leader role. You can work on the front-end or the back-end, or even better: both! Your key responsibilities include: Maintain and improve the connection between business logic and UI in our Flutter app by employing Bloc and Clean Architecture. Design, build, and maintain TypeScript services that drive the app to thousands of phones simultaneously. . Design event-driven systems that provide",
+      "requirements": [
+        "Development - Customer Champions"
+      ],
+      "tags": [
+        "Full-Time",
+        "Development - Customer Champions"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-momomedical_",
+          "date": "2026-12-30T23:24:20.735Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-flex__softwareengineeriirisk-433fw3",
+      "signature": "flex__softwareengineeriiriskengineering",
+      "title": "Software Engineer II, Risk Engineering",
+      "company": "Flex",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Worldwide",
+      "postedAt": "2026-12-30T11:17:10+00:00",
+      "description": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and allowing eligible on time payments to help build a positive credit history, Flex puts households back in control of their cash flow. That work brings together people with different perspectives who challenge the status quo and take ownership of solving difficult problems. For you, that means doing the best work of your career next to people who make you better, and together bringing ideas to life that make a real impact for the people we serve. About the role Flex is looking for a Senior Software Engineer to join our Risk Engineering team. This role involves spearheading the implementation of platforms and APIs crucial for supporting business features within the risk management domain. The Risk Engineering team is dedicated to mitigating credit risk, fraud risk, and risk for launching new products. Our mission is to enhance Flex app accessibility for customers while safeguarding against improper use and unauthorized access by identifying and preventing misuse across all core product areas. The following are some projects/systems in the Risk Platform you will have opportunities to work with: Core decision platform, which is an end-to-end solution for the enterprise decision management lifecycle, including business rule management, analytics, process management, and ML/AI. Event data stream ingestion, which supports near real-time fraud rules setup. Advanced a/b testing and experimentation capabilities for our customers so they can leverage greedy algorithms and fight fraud. What you’ll do Build decision platform / machine learning solutions to respond to/mitigate business risks in Flex. Design and develop 24/7 high-scale APIs and distributed systems. The tech stack will be on AWS. Java would be the language for the existing codebase. Java Spring Boot will be the framework. Work closely with product, design, and engineering peers to launch new features across our web and mobile",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-flex__softwa",
+          "date": "2026-12-30T23:24:21.237Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
     {
       "id": "arbeitnow-bjak__mobileengineeraifinanc-gpd2eu",
       "signature": "bjak__mobileengineeraifinanceagent",
@@ -1035,7 +1245,7 @@
       "activity": [
         {
           "id": "act-fluenceinter",
-          "date": "2026-12-30T13:52:14.402Z",
+          "date": "2026-12-30T23:24:20.599Z",
           "action": "Discovered via GitHub Cron (Remotive)"
         }
       ]
@@ -1067,7 +1277,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-30T13:52:16.099Z",
+          "date": "2026-12-30T23:24:22.072Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -1099,7 +1309,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-30T13:52:16.099Z",
+          "date": "2026-12-30T23:24:22.072Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
