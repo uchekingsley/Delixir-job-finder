@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T19:45:06.197Z",
-  "totalJobs": 25,
-  "newThisRun": 11,
+  "updatedAt": "2026-12-30T05:34:58.650Z",
+  "totalJobs": 27,
+  "newThisRun": 5,
   "sources": [
     {
       "source": "remotive",
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 7,
-      "added": 7
+      "relevant": 2,
+      "added": 0
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 1,
-      "added": 1
+      "relevant": 2,
+      "added": 2
     },
     {
       "source": "hn",
@@ -110,6 +110,66 @@
     }
   ],
   "jobs": [
+    {
+      "id": "jobicy-maze__fullstackproductengine-4xp2ok",
+      "signature": "maze__fullstackproductengineertypescript",
+      "title": "Senior Full Stack Product Engineer (TypeScript)",
+      "company": "Maze",
+      "location": "Canada,  Netherlands,  Portugal,  Spain,  UK",
+      "url": "https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Contract",
+      "eligibility": "US/EU Only",
+      "postedAt": "2026-12-30T02:16:54+00:00",
+      "description": "About Maze Maze is the user research platform that helps companies build the right products faster by making user insights available at the speed of product development. In most companies, research demand far exceeds supply. Time, cost, and lack of access to expertise hold teams back. In today’s AI-powered world, anyone can build a product fast. The real challenge? Deeply understanding user needs and building the right product. That’s where Maze comes in. We believe companies shouldn’t have to choose between building fast and building right. Maze makes research accessible, intuitive, and fast so product teams can put user insights at the center of every decision. Our platform enables researchers, designers, and product managers to quickly recruit participants, run studies autonomously, and surface insights that actually drive product decisions. Our AI capabilities automate the busywork and add depth and direction to the insights themselves. That’s why Maze was recently named the #1 user research platform in UX Tools’ Design Tools Survey —and why we’re scaling fast across industries like B2B SaaS, e-Commerce, Financial Services, Retail, and Automotive, supporting world class customers such as Uber, Amazon, Atlassian, Anthropic & more. Maze is a Series B company backed by top-tier investors (Felicis, Emergence & Amplify). We operate a global remote workforce driven by our core values . Location: Remote , preference for Netherlands, United Kingdom, Ireland, Spain or Portugal. Key engineering and product teams are based in these locales. The Role As a Senior Full Stack Software Engineer on the Product Engineering team, you'll design and deliver high impact features, working closely with product, design, and other engineers to solve complex problems, build scalable solutions, and ensure our systems are maintainable and performant. You’ll take ownership of projects from concept to production, contribute to architectural decisions, write high quality code, and help raise the technical bar by sharing knowledge and best practices with your teammates. You'll work on: Building elegant features for user researchers to analyze and extract compelling insights from qualitative",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Contract",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-maze__fullst",
+          "date": "2026-12-30T05:34:57.243Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-dropbox__fullstackproductsof-9p00wk",
+      "signature": "dropbox__fullstackproductsoftwareengineer",
+      "title": "Senior Full Stack Product Software Engineer",
+      "company": "Dropbox",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/173263-senior-full-stack-product-software-engineer",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2026-12-29T22:16:38+00:00",
+      "description": "Role Description As a Full Stack Engineer at Dropbox , you will help design and develop the seamless, scalable, and user-friendly experiences Dropbox users depend on. You will take ownership of key product areas, delivering end-to-end solutions that combine front-end user interfaces with robust back-end systems. You will play a leadership role in designing scalable architectures and driving impactful product enhancements. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enabled products, providing a comprehensive technology stack for rapid prototyping and reliable deployment of AI-augmented functionality. Our Engineering Career Framework is viewable by anyone outside the company and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more here . Responsibilities Deliver ongoing business impact through ownership of product capabilities or technical systems Lead the design and delivery of software solutions across specific product areas or multi-component systems Collaborate with cross-functional teams to balance technical requirements with business goals Mentor junior engineers and contribute to team development and growth Lead problem-solving initiatives and drive tradeoffs to achieve optimal solutions On-call work may be necessary occasionally to help address bugs, outages, or other operational issues, with the goal of maintaining a stable and high-quality experience for our customers. Requirements 9+ years of professional experience in full-stack development BS degree or higher in Computer Science, a related field, or equivalent experience Strong experience designing, developing, and scaling web applications Expertise in front-end (JavaScript, React, Angular, HTML/CSS) and back-end (Node.js, Python) development Familiarity with databases such as MySQL, PostgreSQL, or MongoDB Durable Skills AI fluency means using these tools to amplify human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve: Awareness : Understand yourself and others. Judgment : Evaluate information and make decisions in complex si",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-dropbox__ful",
+          "date": "2026-12-30T05:34:57.243Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
     {
       "id": "arbeitnow-drevise__fullstackproducteng-a0nmgr",
       "signature": "drevise__fullstackproductengineermwd",
@@ -825,7 +885,7 @@
       "activity": [
         {
           "id": "act-fluenceinter",
-          "date": "2026-12-29T19:45:03.115Z",
+          "date": "2026-12-30T05:34:56.845Z",
           "action": "Discovered via GitHub Cron (Remotive)"
         }
       ]
@@ -857,7 +917,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-29T19:45:05.655Z",
+          "date": "2026-12-30T05:34:57.995Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -889,7 +949,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-29T19:45:05.655Z",
+          "date": "2026-12-30T05:34:57.995Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
