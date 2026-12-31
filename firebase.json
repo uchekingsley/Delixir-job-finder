@@ -11,8 +11,9 @@
         "authorizedRedirectUris": [
           "https://delixir-job-finder.firebaseapp.com/__/auth/handler",
           "https://delixir-job-finder.web.app/__/auth/handler",
+          "https://uchekingsley.github.io",
           "https://uchekingsley.github.io/__/auth/handler",
-          "http://localhost:5173"
+          "http://localhost"
         ]
       }
     }
