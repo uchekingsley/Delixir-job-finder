@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T23:24:22.502Z",
+  "updatedAt": "2026-12-31T05:36:37.639Z",
   "totalJobs": 39,
-  "newThisRun": 10,
+  "newThisRun": 3,
   "sources": [
     {
       "source": "remotive",
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 6,
-      "added": 5
+      "relevant": 2,
+      "added": 0
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 3,
-      "added": 2
+      "relevant": 0,
+      "added": 0
     },
     {
       "source": "hn",
@@ -1245,7 +1245,7 @@
       "activity": [
         {
           "id": "act-fluenceinter",
-          "date": "2026-12-30T23:24:20.599Z",
+          "date": "2026-12-31T05:36:35.355Z",
           "action": "Discovered via GitHub Cron (Remotive)"
         }
       ]
@@ -1277,7 +1277,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-30T23:24:22.072Z",
+          "date": "2026-12-31T05:36:36.975Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -1309,7 +1309,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-30T23:24:22.072Z",
+          "date": "2026-12-31T05:36:36.974Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
