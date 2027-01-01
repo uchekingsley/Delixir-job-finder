@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T05:56:11.721Z",
-  "totalJobs": 55,
+  "updatedAt": "2027-01-01T14:47:45.382Z",
+  "totalJobs": 59,
   "newThisRun": 6,
   "sources": [
     {
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 8,
-      "added": 1
+      "relevant": 11,
+      "added": 2
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 3,
-      "added": 3
+      "relevant": 2,
+      "added": 2
     },
     {
       "source": "hn",
@@ -110,6 +110,128 @@
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow-rockstardevelopersgmbh__kien-ykw3av",
+      "signature": "rockstardevelopersgmbh__kientwicklerfullstackkiagentenundspracheinappstypescriptoderpythonmwd",
+      "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+      "company": "Rockstardevelopers GmbH",
+      "location": "Remote · Stuttgart",
+      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T09:30:59.000Z",
+      "description": "Du baust KI-Funktionen, die Menschen bei ihrer täglichen Arbeit in einer Anwendung benutzen. Wir suchen jemanden, der das schon einmal bis in den Betrieb gebracht hat: vom Aufruf des Sprachmodells über das geprüfte Ergebnis bis zur Oberfläche. Wer KI bisher nur als Werkzeug beim eigenen Programmieren einsetzt, ist bei dieser Stelle nicht richtig. Wer wir sind Rockstardevelopers wurde 2015 in Mannheim gegründet und hat Büros in Stuttgart und München. Wir haben hunderte Projekte für Enterprise- und Mittelstandskunden umgesetzt. Seit einiger Zeit verschiebt sich unser Schwerpunkt in Richtung KI und Machine Learning, und zwar mit Lösungen, die beim Kunden produktiv gehen. Worum es geht Unser Kunde ist ein Softwarehersteller, dessen Produkte viele Anwender jeden Tag beruflich nutzen, im Web und in der App. In diese Produkte bauen wir gemeinsam mit den Entwicklern des Kunden KI-Funktionen ein. Ein Beispiel: Ein Nutzer spricht oder tippt, was er gerade erledigt hat. Die KI erkennt daraus die einzelnen Vorgänge und legt sie strukturiert an, der Nutzer gibt das Ergebnis frei, dann wird gespeichert. Die Daten in diesen Produkten sind sensibel. Entsprechend sorgfältig arbeiten wir mit ihnen. Du arbeitest in einem gemischten Team und gibst dein Wissen an die Entwickler des Kunden weiter. Der Start ist für Anfang 2027 geplant. Du arbeitest überwiegend remote und bist zum Start und zu einzelnen Terminen vor Ort beim Kunden in Deutschland. Projektsprache ist Deutsch. Der Kunde will ein festes Team, in dem das Wissen bleibt. Deshalb suchen wir dich in Festanstellung. Aufgaben KI-Funktionen in bestehende Apps und Weboberflächen einbauen Backend-Dienste für den KI-Teil entwickeln: Modellaufrufe, Werkzeugaufrufe (Tool Calling) und Ergebnisse in einem festen Schema Gesprochene und getippte Eingaben verarbeiten, bis zum geprüften Datensatz Die Freigabe durch den Menschen als festen Schritt im Ablauf bauen Testfälle mit erwartetem Ergebnis aufbauen, damit jede Änderung an Prompt oder Modell messbar wird Sorgfältig mit sensiblen Daten umgehen: so wenige Daten wie möglich ans Modell geben, Kunden sauber voneinander trennen, Zugriffe protokollieren Dein Vorgehen im Team erklären und die",
+      "requirements": [
+        "Remote",
+        "Software Development"
+      ],
+      "tags": [
+        "Full-Time",
+        "Remote",
+        "Software Development"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-rockstardeve",
+          "date": "2027-01-01T14:47:43.027Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-consensys__productdesignermo-nlnzb9",
+      "signature": "consensys__productdesignermoney",
+      "title": "Product Designer, Money",
+      "company": "Consensys",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "url": "https://jobicy.com/jobs/174157-product-designer-money-2",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Africa / EMEA",
+      "postedAt": "2027-01-01T07:37:24+00:00",
+      "description": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own. Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day. About the team MetaMask's design team is working to establish MetaMask as the premier wallet in fintech, elevating the craft of design and leading the industry as the next phase of decentralized finance unfolds. Our focus is reducing friction while preserving user trust, so more people can safely explore the world of Web3. Money is where MetaMask becomes somewhere people keep their everyday money. It brings together the Money Account and mUSD, the MetaMask Card, virtual bank accounts and the ways money moves in and out of the app. It has to feel effortless. Money should be woven through the whole product so it just works, and it should strengthen everything around it, especially Trade, so that moving between earning, spending and trading feels like one product. Not your typical design role We're looking for a specific kind of designer: a builder. You won't run a long discovery process or wait for tickets from product. You'll be shipping. You're comfortable owning front-end work end to end, you'd rather open a PR than write a handoff spec, and your prototypes are the real thing, running in code against real data. You'll work with AI agents as collaborators every day: agents that write, review and test alongside you. And you'll help us work out what that means for how product, design and engineering work together. We're redesigning how this team builds, not just what it builds, and we want you shaping that with us. This is a senior IC role with real leadership. You'll help lead design",
+      "requirements": [
+        "Web, UI & UX Design"
+      ],
+      "tags": [
+        "Full-Time",
+        "Web, UI & UX Design"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-consensys__p",
+          "date": "2027-01-01T14:47:43.322Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "arbeitnow-almedia__frontendengineer-j346dt",
+      "signature": "almedia__frontendengineer",
+      "title": "Senior Frontend Engineer",
+      "company": "Almedia",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/almedia/senior-frontend-engineer-berlin-79488",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "US/EU Only",
+      "postedAt": "2027-01-01T06:40:09.000Z",
+      "description": "Our bar is high, and this is the best place for ambitious builders. Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast. Senior Frontend Engineer This role is for a highly experienced and autonomous engineer who will own the frontend architecture, set a high bar for code quality, and significantly impact product direction through hands-on development and strategic collaboration. What You'll Do 🎯 Own the Architecture: Design, develop, and maintain a new codebase using React and TypeScript to create a scalable, clean, and efficient frontend architecture. Drive Product Quality at Speed: Deliver high-quality, testable code at a high pace, enabling a culture of developer productivity and smooth feature deployment through efficient processes. Integrate Data-Driven Decisions: Implement and manage integrations with external services for A/B testing and feature flagging to ensure the product vision is validated and guided by data. Collaborate and Lead: Work closely with our CTO, backend teams, and Product to translate the product vision into a robust technical reality. You'll serve as a key resource for technical decision-making and mentor other engineers. Using AI tools (Claude, Cursor, Copilot, etc.) as part of your everyday toolkit. We actively encourage AI-assisted development. What You'll Bring 💡 Frontend Mastery: Extensive experience (7+ years) in developing scalable applications with TypeScript and React. Full-Stack Acumen: A functional understanding of JS backends (e.g., NestJS) to facilitate seamless collaboration and end-to-end development. Quality & Performance Focus: A proven ability to write high-quality, testable code and a passion for optimizing performance to ensure a smooth user experience. Design Sensitivity: A great eye for design and the ability to work independently to create a polished, user-friendly interface. Bonus: Experience in writing React Native applications is a plus. What Makes You a Great Fit 🌟 You're a self-starter with a strong ownership mindset who takes full accountability for the entire fronte",
+      "requirements": [
+        "Tech"
+      ],
+      "tags": [
+        "Full-Time",
+        "Tech"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-almedia__fro",
+          "date": "2027-01-01T14:47:43.027Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-affirm__analyticsmanagerfull-f4lzjg",
+      "signature": "affirm__analyticsmanagerfullstack",
+      "title": "Analytics Manager, Full Stack",
+      "company": "Affirm",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174123-analytics-manager-full-stack",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T04:12:33+00:00",
+      "description": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Affirm is reinventing credit to make it more honest and transparent, giving consumers flexible ways to pay without hidden fees or compounding interest. After building a market-leading BNPL network with 30M+ customers, $50B+ GMV and 500k merchants, we’re entering our next ambitious chapter: transforming DTC shopping. At the center of this vision is the Affirm Marketplace, a rapidly scaling, high-leverage platform that connects consumers with merchants in a dynamic, two-sided ecosystem. About the Team The Risk & Analytics team makes crucial decisions that direct Affirm’s business strategy. Our team designs and runs experiments to decide which product features to launch and which marketing campaigns to fund. We analyze performance not just to report on it, but to determine where to invest resources for maximum impact through building tools and analytical frameworks. We take ownership of the entire analytical lifecycle, from initial question to final business decision, ensuring Affirm grows efficiently and intelligently. After building a market-leading BNPL network, we’re entering our next ambitious chapter: transforming DTC shopping. At the center of this vision is the Affirm Marketplace, a rapidly scaling, high-leverage platform that connects consumers with merchants in a dynamic, two-sided ecosystem. What you’ll do Own the data foundations for Customer Servicing, building a trusted single source of truth that supports reporting, self-service analytics, and advanced modeling across the organization. Build and evolve core data models, reusable datasets, and shared metric definitions so teams use consistent data and business logic to understand servicing performance and customer outcomes. Partner with Engineering and Product to improve data instrumentation and pipelines. Establish standards for data quality, testi",
+      "requirements": [
+        "Data Science & Analytics"
+      ],
+      "tags": [
+        "Full-Time",
+        "Data Science & Analytics"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-affirm__anal",
+          "date": "2027-01-01T14:47:43.323Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
     {
       "id": "arbeitnow-virtual7gmbh__javafullstackd-49wtz3",
       "signature": "virtual7gmbh__javafullstackdevelopermwd",
@@ -1752,7 +1874,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2027-01-01T05:56:10.903Z",
+          "date": "2027-01-01T14:47:44.822Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -1784,7 +1906,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2027-01-01T05:56:10.903Z",
+          "date": "2027-01-01T14:47:44.822Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
