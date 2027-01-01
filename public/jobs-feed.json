@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T23:17:11.232Z",
-  "totalJobs": 51,
-  "newThisRun": 13,
+  "updatedAt": "2027-01-01T05:56:11.721Z",
+  "totalJobs": 55,
+  "newThisRun": 6,
   "sources": [
     {
       "source": "remotive",
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 10,
-      "added": 10
+      "relevant": 8,
+      "added": 1
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 1,
-      "added": 1
+      "relevant": 3,
+      "added": 3
     },
     {
       "source": "hn",
@@ -110,6 +110,126 @@
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow-virtual7gmbh__javafullstackd-49wtz3",
+      "signature": "virtual7gmbh__javafullstackdevelopermwd",
+      "title": "Senior Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Hamburg, Hamburg, Deutschland",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T00:31:54.000Z",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Clusters Finance. DEINE MISSION Als Senior Java Fullstack Developer (m/w/d) gestaltest du leistungsfähige Anwendungen, vom Backend mit Java und Spring bis zum Frontend mit React. Dabei bringst du deine Expertise in die Entwicklung, automatisierte Bereitstellung und Qualitätssicherung der Software ein. Deine Aufgaben Entwicklung und Weiterentwicklung von Backend-Komponenten auf Basis von Java/Java EE und Spring Umsetzung moderner Benutzeroberflächen mit React und JavaScript/TypeScript Implementierung von Datenbankzugriffen und Anbindung relationaler Datenbanken wie Oracle oder PostgreSQL Containerisierung von Anwendungen mit Docker sowie Verwaltung und Bereitstellung mit Kubernetes Einbindung und Weiterentwicklung von CI/CD-Pipelines mit Jenkins zur Automatisierung von Build-, Test- und Deployment-Prozessen Erstellung und Durchführung von Unit- und Integrationstests, unter anderem mit JUnit und Mockito, zur Sicherstellung der Softwarequalität DAS IST UNS WICHTIG Mindestens 5 Jahre praktische Erfahrung in der Softwareentwicklung sowie fundierte Kenntnisse in Java/Java EE und Spring Sicherer Umgang mit JavaScript/TypeScript und React zur Entwicklung moderner Frontend-Anwendungen Erfahrung mit CI/CD-Prozessen und Jenkins zur automatisierten Erstellung, Prüfung und Bereitstellung von Anwendungen Kenntnisse in der Containerisierung mit Docker und der Verwaltung von Anwendungen mit Kubernetes KnowHow mit relationalen Datenbanken wie Oracle oder PostgreSQL sowie mit Applikationsservern wie JBoss von Vorteil Idealerweise Erfahrung mit JUnit, Mockito und testgetriebener Entwicklung Sehr gute Deutschkenntnisse auf C1-Niveau sowie Englisch auf Konversationsniveau Bereitschaft zu regelmäßigen Vor-Ort-Terminen bei einem Remote-Anteil von etwa 80 % DEIN N",
+      "requirements": [
+        "Customer Cluster Finance"
+      ],
+      "tags": [
+        "Full-Time",
+        "Customer Cluster Finance"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-virtual7gmbh",
+          "date": "2027-01-01T05:56:09.618Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-trm__softwareengineerfullsta-86trzt",
+      "signature": "trm__softwareengineerfullstackproductengineering",
+      "title": "Senior Software Engineer, Full Stack | Product Engineering",
+      "company": "TRM Labs",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174074-senior-software-engineer-full-stack-product-engineering",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T00:12:03+00:00",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Full-Stack Product Engineering team is responsible for building a comprehensive set of features, frameworks, and functionalities for both end customers and internal-facing teams to successfully execute and scale TRM’s business. We are looking for a pragmatic full-stack engineer who can build reliable and scalable software that will be used by all TRM customers. You’ll also design backend APIs with a deep understanding of the customer experience and performance. As an early member of the team, you will be deeply involved in the technical details along with our operational processes to champion the velocity, quality, and overall impact of TRM, ultimately building a safer financial system for billions of people. The impact you’ll have here: Work on complex engineering problems that help you build and hone not only technical skills but also project management and human/soft skills. Develop and maintain public APIs that are part of the API Product suite Collaborate with stakeholders on transforming a functional vision into a tangible roadmap with clear outcomes. Support and enable internal business units through shared engineering services and functionalities. Develop cross-functional relationships with stakeholders across the organization to understand and empower their mission from end to end. Experience designing and building scalable systems, web applications, APIs, and services (our backend is built in Node.js but prior experience in Node.js is not required; we believe tools and languages can be learned on the job) What we’re looking for: Backend engineering experience building and operating scalable production-grade services (e.g Node.js, Java, Python, Go, or similar. Proficiency in modern frontend development, including frameworks such as React, with experience building interactive, design",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-trm__softwar",
+          "date": "2027-01-01T05:56:09.813Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-trm__datascientistfullstack-nldmkb",
+      "signature": "trm__datascientistfullstack",
+      "title": "Senior Data Scientist, Full Stack",
+      "company": "TRM Labs",
+      "location": "Canada,  USA",
+      "url": "https://jobicy.com/jobs/174068-senior-data-scientist-full-stack-2",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T00:11:29+00:00",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM Labs is a blockchain intelligence company committed to fighting crime and creating a safer world. By leveraging blockchain data, threat intelligence, and advanced analytics, our products empower governments, financial institutions, and crypto businesses to combat illicit activity and global security threats. At TRM, you'll join a mission-driven, fast-paced team made up of experts in law enforcement, data science, engineering, and financial intelligence, tackling complex global challenges daily. As a Senior Data Scientist, Attribution, you will be embedded within a specific risk category (e.g., Sanctions, Cybercrime, Counter Terrorism) and own the attribution algorithms that drive direct customer outcomes — from seizing illicit funds to disrupting crypto-enabled crime networks. You'll operate as equal parts Subject Matter Expert and Data Scientist , translating deep domain knowledge into production-grade intelligence. The impact you'll have here: Own end-to-end attribution for a risk category : identify high-impact targets, build algorithms (heuristics, ML models, AI agents), and ship to production. Collaborate tightly with — and become — a Subject Matter Expert for your category, translating customer and GTM needs into actionable intelligence. Navigate all intelligence layers ( Network / On-chain / Protocol ) to uncover patterns competitors can't replicate. Ship production-quality code — heuristics, ML models, and data pipelines — with rigorous evaluation and scalable architecture. Drive measurable outcomes: billions in illicit funds traced, seized, or prevented. What we’re looking for: Quantitative background (Computer Science, Statistics, Engineering, Economics, Physics). Strong problem-solving mindset : gets to the root cause, leverages creativity, and thrives in ambiguity with a hypothes",
+      "requirements": [
+        "Data Science & Analytics"
+      ],
+      "tags": [
+        "Full-Time",
+        "Data Science & Analytics"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-trm__datasci",
+          "date": "2027-01-01T05:56:09.813Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-seon__vicepresidentsolutions-wc2ik8",
+      "signature": "seon__vicepresidentsolutionsengineeringgrowth",
+      "title": "Vice President, Solutions Engineering & Growth",
+      "company": "SEON",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174062-vice-president-solutions-engineering-growth",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Africa / EMEA",
+      "postedAt": "2027-01-01T00:02:30+00:00",
+      "description": "SEON is the fraud prevention platform that stops complex automated attacks without adding unnecessary friction. SEON is the fraud prevention platform that stops complex automated attacks without adding unnecessary friction. It combines 1,100+ real-time, first-party signals with AI to surface patterns that are hard to see otherwise. Digital footprint, device and behavior data let SEON monitor risk across the customer journey, catching fraud before KYC and protecting accounts after signup. Teams keep control of their own custom rules and AI risk scoring, and can connect their preferred AI tools to SEON’s risk data through a secure integration to investigate faster. Thousands of companies worldwide, including BNP Paribas, Flutter, Revolut, Spotify and WHOOP, rely on SEON to launch products, enter markets and run promotions with less fraud risk. SEON operates from Austin, London, Budapest and Singapore. Learn more at seon.io . The role We win when customers believe our technology will solve their problem, and we grow when it does. You will own both. As a member of the revenue leadership team, you will lead our global solutions engineering and product growth organization across North America, LATAM and EMEA: including regional leaders, solutions engineers, growth leads and data scientist teams. This is a hands-on executive level. You will build the leaders and systems that let the team scale, and you will personally step into the deals that matter most. What you'll own Technical win. Set the strategy for discovery, demos, proofs of value (PoVs), RFPs and security reviews. Define when we invest SE time, what a PoV must prove and when we walk away. Revenue. Share accountability with Sales leadership for new and expansion ARR. Bring a clear technical view to forecast and pipeline reviews, including which deals are truly at risk. Growth. Lead product growth specialists who drive adoption, cross-sell and expansion in existing accounts, using product usage data to decide where to act. Strategic deals. Serve as the senior technical voice with customer executives on our largest opportunities. Product and pricing. Shape pricing, packaging and non-standard deals with GTM Opera",
+      "requirements": [
+        "Sales"
+      ],
+      "tags": [
+        "Full-Time",
+        "Sales"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-seon__vicepr",
+          "date": "2027-01-01T05:56:09.813Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
     {
       "id": "arbeitnow-rausgegangengmbh__fullstacko-yfqat8",
       "signature": "rausgegangengmbh__fullstackoderbackendentwicklerinmwd",
@@ -1632,7 +1752,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-31T23:17:10.950Z",
+          "date": "2027-01-01T05:56:10.903Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -1664,7 +1784,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2026-12-31T23:17:10.950Z",
+          "date": "2027-01-01T05:56:10.903Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
