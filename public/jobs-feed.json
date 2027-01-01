@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T14:47:45.382Z",
-  "totalJobs": 59,
-  "newThisRun": 6,
+  "updatedAt": "2027-01-01T23:23:19.586Z",
+  "totalJobs": 62,
+  "newThisRun": 5,
   "sources": [
     {
       "source": "remotive",
@@ -14,8 +14,8 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 11,
-      "added": 2
+      "relevant": 8,
+      "added": 1
     },
     {
       "source": "jobicy",
@@ -110,6 +110,96 @@
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow-fanduel__dataplatformenginee-8sjysj",
+      "signature": "fanduel__dataplatformengineer",
+      "title": "Data Platform Engineer",
+      "company": "Fanduel",
+      "location": "Edinburgh",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
+      "source": "arbeitnow",
+      "sourceLabel": "Arbeitnow",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T21:55:16.000Z",
+      "description": "<p>FanDuel Group is a world-class team of brands and products that deliver sports betting, gaming and entertainment to millions of US sports fans every day. That’s no easy task and wouldn&#39;t be possible without a fantastic team who have helped us pioneer new products and innovative features that make us a leader in the industry. <br><br>The company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland. The company’s affiliates have offices worldwide, including in Ireland, Portugal, Romania, and Australia.<br><br>FanDuel Group is a subsidiary of Flutter Entertainment, the world&#39;s largest sports betting and gaming operator with a portfolio of globally recognized brands and traded on the New York Stock Exchange (NYSE: FLUT).<br><br>THE POSITION<br><br>Our roster has an opening with your name on it<br><br>We are seeking a&nbsp;Data Engineer&nbsp;to help lead the technical design and implementation of our most critical data infrastructure and products. You’ll be responsible for designing scalable systems, setting data architecture standards, and solving complex technical challenges that power analytics, data science, and business function use cases across the company.<br><br>You will work closely with engineers, product managers, and business stakeholders to architect data solutions that are performant, reliable, and built with a long-term, customer-centric mindset.<br><br>If you’re excited by this challenge and want to work within a dynamic company, then we’d love to hear from you.<br><br>THE GAME PLAN<br>Everyone on our team has a part to play<br><br>Implement High-Impact Data Systems</p> <ul> <li>Implement and help design scalable, maintainable, and secure real-time and streaming data infrastructure and architectures that support enterprise-wide data needs</li> <li>Define standards for real-time system design and real-time tooling using modern tools and cloud-native technologies, and driving technical roadmaps for multi-phase and cross-team initiatives</li> <li>Collaborate with cross-functional stakeholders to translate business and analytical requirements into end-to-end data solutio",
+      "requirements": [
+        "Data Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Data Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Arbeitnow to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-fanduel__dat",
+          "date": "2027-01-01T23:23:17.893Z",
+          "action": "Discovered via GitHub Cron (Arbeitnow)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-seatgeek__fullstackengineerf-e9i0vw",
+      "signature": "seatgeek__fullstackengineerfanxai",
+      "title": "Senior Fullstack Engineer, FanX AI",
+      "company": "SeatGeek",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174383-senior-fullstack-engineer-fanx-ai",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T19:52:53+00:00",
+      "description": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing industry. By catering to both consumers and enterprises, we’re powering a new, open entertainment ecosystem where fans have effortless access to experiences, and teams, venues, and shows have seamless access to their audiences. Because everyone should expect more from ticketing. SeatGeek has an ever-evolving product that's reshaping the way the ticketing industry works. You’ll join the team responsible for ensuring SeatGeek.com is fast, reliable, and delivering joy to all of our fans. What you'll do Bring a passion for product to work with the SeatGeek design team and product managers to bring ideas to life to delight fans with AI-powered features Mentor and grow web engineers across the organization as you remain on the cutting edge of AI feature development and tool use Contribute to increasing the maturity of our front end tech strategy and stack with a focus on generative AI What you have 5+ years of professional experience in frontend software engineering, having led product initiatives end-to-end in recent years, preferably with user-facing AI TypeScript/JavaScript: You have an exceptional grasp of the language. You keep up with the latest spec and look for every opportunity to use new features. You're familiar with at least one modern framework and client side rendering technique. We use TypeScript, React, and Next.js to create our user interfaces, although specific knowledge of those is not a prerequisite UI & Product Instincts: You have feelings about how a web page should look and feel, care about the nuances of how users will work with the product you're building, and aim to build inclusive and accessible experiences. We don't expect you to be a visual designer, but we're looking for someone who can build on the work of our experienced design team and express opinions about how best to leverage AI Architecture and Performance optimization: You are comfortable going deeper into the stack to untangle caching inefficiencies, and troubleshoot across a wide array of distributed systems",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-seatgeek__fu",
+          "date": "2027-01-01T23:23:18.151Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
+    {
+      "id": "jobicy-fin__mobileengineer-h7qt23",
+      "signature": "fin__mobileengineer",
+      "title": "Mobile Engineer",
+      "company": "Fin",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174222-mobile-engineer-3",
+      "source": "jobicy",
+      "sourceLabel": "Jobicy",
+      "workType": "Full-Time",
+      "eligibility": "Unknown",
+      "postedAt": "2027-01-01T12:22:59+00:00",
+      "description": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - whether to other Fin users, directly into bank accounts, or across crypto rails. By combining the speed of crypto with the reliability and trust of traditional finance, Fin reimagines how money moves worldwide. If banks and payment products were reinvented today, they would look like Fin. About the Role We are looking for a Mobile Engineer to own our mobile experience across iOS and Android using React Native. This will be the first time many users interact with Fin, so your work will define how our product feels in the real world. You will turn messy real world payment flows into simple, intuitive interfaces, and help hide the complexity of crypto, wallets, and cross border settlement behind a smooth mobile experience. You will work closely with the founders and the rest of the engineering team, make foundational decisions about architecture and design, and ship features from idea to production. If you care about building delightful consumer products on top of serious infrastructure, this is for you. We value your time: our process focuses on practical system design and architectural discussions, not LeetCode grinding or unpaid take-home assignments. Responsibilities Own the Fin mobile app across iOS and Android using React Native, from architecture to implementation and polish. Design and implement flows that make sending, receiving, and managing money feel simple and trustworthy for everyday users. Help design secure account and custody patterns that can scale to handle meaningful balances and real world usage. Collaborate with design and product to prototype, refine, and ship new features quickly. Maintain a high bar for code quality through thoughtful architecture, code review, and testing. Work with backend and infra engineers to integrate APIs, payments, and identity or security features into the mobile app. Qualifications 3+ years of experience building and shippin",
+      "requirements": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Full-Time",
+        "Software Engineering"
+      ],
+      "applyInstructions": "Open the original listing on Jobicy to submit your application.",
+      "status": "new",
+      "activity": [
+        {
+          "id": "act-fin__mobilee",
+          "date": "2027-01-01T23:23:18.151Z",
+          "action": "Discovered via GitHub Cron (Jobicy)"
+        }
+      ]
+    },
     {
       "id": "arbeitnow-rockstardevelopersgmbh__kien-ykw3av",
       "signature": "rockstardevelopersgmbh__kientwicklerfullstackkiagentenundspracheinappstypescriptoderpythonmwd",
@@ -1874,7 +1964,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2027-01-01T14:47:44.822Z",
+          "date": "2027-01-01T23:23:18.973Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -1906,7 +1996,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2027-01-01T14:47:44.822Z",
+          "date": "2027-01-01T23:23:18.973Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
