@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T23:23:19.586Z",
+  "updatedAt": "2027-01-02T05:26:07.851Z",
   "totalJobs": 62,
-  "newThisRun": 5,
+  "newThisRun": 2,
   "sources": [
     {
       "source": "remotive",
@@ -14,15 +14,15 @@
       "source": "arbeitnow",
       "label": "Arbeitnow",
       "fetched": 300,
-      "relevant": 8,
-      "added": 1
+      "relevant": 3,
+      "added": 0
     },
     {
       "source": "jobicy",
       "label": "Jobicy",
       "fetched": 50,
-      "relevant": 2,
-      "added": 2
+      "relevant": 1,
+      "added": 0
     },
     {
       "source": "hn",
@@ -1964,7 +1964,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2027-01-01T23:23:18.973Z",
+          "date": "2027-01-02T05:26:07.256Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
@@ -1996,7 +1996,7 @@
       "activity": [
         {
           "id": "act-taptapsend__",
-          "date": "2027-01-01T23:23:18.973Z",
+          "date": "2027-01-02T05:26:07.256Z",
           "action": "Discovered via GitHub Cron (Taptap Send (Ashby))"
         }
       ]
